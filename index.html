@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox Game Codes Directory - Top 120 Games</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo" onclick="showHome()">🎮 Roblox <span>Codes</span></div>
+      <nav class="nav-links">
+        <button type="button" class="nav-btn" onclick="showHome()">Games (120)</button>
+        <button type="button" class="nav-btn" onclick="showDisclaimer()">Disclaimer</button>
+        <span class="live-badge">Top 120 Active</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Home View -->
+    <section id="homeView">
+      <div class="hero">
+        <div class="hero-tag">120 MOST PLAYED ROBLOX EXPERIENCES</div>
+        <h1>Roblox Game Codes Directory</h1>
+        <p>Active reward codes appear at the top with a Copy button. Expired codes appear at the bottom without a copy button.</p>
+
+        <div class="stats-bar" id="globalStats"></div>
+
+        <div class="controls-row">
+          <input type="text" id="searchInput" placeholder="Search among 120 Roblox games (e.g., Steal An Egg, Blox Fruits, 99 Nights)..." />
+          <select id="sortSelect" aria-label="Sort games">
+            <option value="rank">Sort: Most Players</option>
+            <option value="active">Sort: Most Active Codes</option>
+            <option value="name">Sort: A to Z</option>
+          </select>
+          <button type="button" class="reset-btn" id="resetBtn">Reset</button>
+        </div>
+
+        <div class="filters" id="categoryFilters">
+          <button type="button" class="filter-btn active" data-cat="All">All (120)</button>
+          <button type="button" class="filter-btn" data-cat="Anime">Anime</button>
+          <button type="button" class="filter-btn" data-cat="Simulator">Simulator</button>
+          <button type="button" class="filter-btn" data-cat="Action">Action & Survival</button>
+          <button type="button" class="filter-btn" data-cat="Social">Roleplay & Social</button>
+        </div>
+
+        <div class="alpha-bar" id="alphaBar" aria-label="Filter by starting letter"></div>
+      </div>
+
+      <div class="games-grid" id="gamesGrid"></div>
+    </section>
+
+    <!-- Single Game Detail View -->
+    <section id="gameDetailView" class="hidden">
+      <button type="button" class="back-btn" onclick="showHome()">← Back to All 120 Games</button>
+      <div id="gameDetailContent"></div>
+    </section>
+
+    <!-- Disclaimer View -->
+    <section id="disclaimerView" class="hidden">
+      <button type="button" class="back-btn" onclick="showHome()">← Back to All 120 Games</button>
+      <div class="info-card">
+        <h2>Disclaimer & Usage Notice</h2>
+        <p>This website is an independent fan resource organizing publicly shared reward codes and redemption steps for popular Roblox games.</p>
+        <p>This site is <strong>not affiliated with, endorsed by, sponsored by, or officially connected to</strong> Roblox Corporation or any game developers.</p>
+        <p>Developers can expire or change codes at any time. Active codes appear at the top with a copy button, while expired codes remain at the bottom without a copy button.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Unofficial Roblox codes directory • 120 games list.</p>
+      <button type="button" class="link-btn" onclick="showDisclaimer()">Disclaimer</button>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    const gamesGrid = document.getElementById('gamesGrid');
+    const searchInput = document.getElementById('searchInput');
+    const sortSelect = document.getElementById('sortSelect');
+    const resetBtn = document.getElementById('resetBtn');
+    const globalStats = document.getElementById('globalStats');
+    const alphaBar = document.getElementById('alphaBar');
+    const homeView = document.getElementById('homeView');
+    const gameDetailView = document.getElementById('gameDetailView');
+    const disclaimerView = document.getElementById('disclaimerView');
+    const gameDetailContent = document.getElementById('gameDetailContent');
+
+    let currentCategory = 'All';
+    let currentLetter = 'All';
+
+    function renderGlobalStats() {
+      const totalActive = robloxGames.reduce((sum, g) => sum + g.activeCodes.length, 0);
+      const totalExpired = robloxGames.reduce((sum, g) => sum + g.expiredCodes.length, 0);
+
+      globalStats.innerHTML = `
+        <div class="stat-box">
+          <span class="stat-num">${robloxGames.length}</span>
+          <span class="stat-label">Roblox Games</span>
+        </div>
+        <div class="stat-box active-stat">
+          <span class="stat-num">${totalActive}</span>
+          <span class="stat-label">Active Codes</span>
+        </div>
+        <div class="stat-box expired-stat">
+          <span class="stat-num">${totalExpired}</span>
+          <span class="stat-label">Expired Codes</span>
+        </div>
+      `;
+    }
+
+    function renderAlphaBar() {
+      const letters = ['All', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
+      alphaBar.innerHTML = letters.map(letter => `
+        <button type="button" class="alpha-btn ${currentLetter === letter ? 'active' : ''}" data-letter="${letter}">
+          ${letter}
+        </button>
+      `).join('');
+
+      alphaBar.querySelectorAll('.alpha-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentLetter = btn.dataset.letter;
+          renderAlphaBar();
+          renderGames();
+        });
+      });
+    }
+
+    function renderGames() {
+      const query = searchInput.value.toLowerCase().trim();
+      const sortBy = sortSelect.value;
+
+      let filtered = robloxGames.filter(game => {
+        const matchesCat = currentCategory === 'All' || game.category === currentCategory;
+        const matchesSearch = game.title.toLowerCase().includes(query) || game.category.toLowerCase().includes(query);
+        const matchesLetter = currentLetter === 'All' || game.title.toUpperCase().startsWith(currentLetter);
+        return matchesCat && matchesSearch && matchesLetter;
+      });
+
+      if (sortBy === 'active') {
+        filtered.sort((a, b) => b.activeCodes.length - a.activeCodes.length || a.rank - b.rank);
+      } else if (sortBy === 'name') {
+        filtered.sort((a, b) => a.title.localeCompare(b.title));
+      } else {
+        filtered.sort((a, b) => a.rank - b.rank);
+      }
+
+      if (filtered.length === 0) {
+        gamesGrid.innerHTML = `<div class="no-results">No games matched your filter. Click Reset to show all ${robloxGames.length} games.</div>`;
+        return;
+      }
+
+      gamesGrid.innerHTML = filtered.map(game => `
+        <article class="game-card" onclick="openGame('${game.id}')">
+          <div class="card-top">
+            <span class="rank-badge">#${game.rank}</span>
+            <span class="cat-badge">${game.category}</span>
+          </div>
+          <h3>${game.title}</h3>
+          <p class="players-info">${game.popularity}</p>
+          <div class="card-stats">
+            <span class="active-count">● ${game.activeCodes.length} Active</span>
+            <span class="expired-count">● ${game.expiredCodes.length} Expired</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function copyCode(code, btn) {
+      navigator.clipboard.writeText(code);
+      const original = btn.innerText;
+      btn.innerText = "Copied!";
+      btn.classList.add("copied");
+      setTimeout(() => {
+        btn.innerText = original;
+        btn.classList.remove("copied");
+      }, 1500);
+    }
+
+    function openGame(gameId) {
+      const game = robloxGames.find(g => g.id === gameId);
+      if (!game) return;
+
+      homeView.classList.add('hidden');
+      disclaimerView.classList.add('hidden');
+      gameDetailView.classList.remove('hidden');
+      window.scrollTo(0, 0);
+
+      const activeRows = game.activeCodes.length > 0
+        ? game.activeCodes.map(c => `
+            <tr>
+              <td class="code-text active-code">${c.code}</td>
+              <td>${c.reward}</td>
+              <td>
+                <button type="button" class="copy-btn" onclick="copyCode('${c.code.replace(/'/g, "\\'")}', this)">Copy</button>
+              </td>
+            </tr>
+          `).join('')
+        : `<tr><td colspan="3" class="empty-msg">No active codes available right now. Check back soon!</td></tr>`;
+
+      const expiredRows = game.expiredCodes.length > 0
+        ? game.expiredCodes.map(c => `
+            <tr>
+              <td class="code-text expired">${c.code}</td>
+              <td>${c.reward}</td>
+              <td><span class="status-pill expired">Expired</span></td>
+            </tr>
+          `).join('')
+        : `<tr><td colspan="3" class="empty-msg">No expired codes recorded for this game.</td></tr>`;
+
+      gameDetailContent.innerHTML = `
+        <div class="detail-header">
+          <div class="detail-badges">
+            <span class="rank-badge">Rank #${game.rank}</span>
+            <span class="cat-badge">${game.category}</span>
+          </div>
+          <h2>${game.title} Codes</h2>
+          <p class="how-to"><strong>How to redeem:</strong> ${game.howToRedeem}</p>
+        </div>
+
+        <div class="codes-section">
+          <h3 class="section-title active-title">Active Working Codes</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Reward</th>
+                  <th>Copy</th>
+                </tr>
+              </thead>
+              <tbody>${activeRows}</tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="codes-section">
+          <h3 class="section-title expired-title">Expired Codes</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Reward</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>${expiredRows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function showHome() {
+      gameDetailView.classList.add('hidden');
+      disclaimerView.classList.add('hidden');
+      homeView.classList.remove('hidden');
+    }
+
+    function showDisclaimer() {
+      homeView.classList.add('hidden');
+      gameDetailView.classList.add('hidden');
+      disclaimerView.classList.remove('hidden');
+      window.scrollTo(0, 0);
+    }
+
+    searchInput.addEventListener('input', renderGames);
+    sortSelect.addEventListener('change', renderGames);
+
+    resetBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      sortSelect.value = 'rank';
+      currentCategory = 'All';
+      currentLetter = 'All';
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      document.querySelector('.filter-btn[data-cat="All"]').classList.add('active');
+      renderAlphaBar();
+      renderGames();
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCategory = btn.dataset.cat;
+        renderGames();
+      });
+    });
+
+    renderGlobalStats();
+    renderAlphaBar();
+    renderGames();
+  </script>
+</body>
+</html>
