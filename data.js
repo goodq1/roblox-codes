@@ -1,1625 +1,1510 @@
 const robloxGames = [
   {
-    id: "blox-fruits",
-    rank: 1,
-    title: "Blox Fruits",
-    category: "Anime",
-    popularity: "Top Concurrent Players",
-    howToRedeem: "Click the blue Gift/Twitter icon on the left side of the screen, enter the code, and click Redeem.",
-    activeCodes: [
-      { code: "KITT_RESET", reward: "Stat Reset" },
-      { code: "SUB2CAPTAINMAUI", reward: "2x EXP (20 mins)" },
-      { code: "SUB2GAMERROBOT_EXP1", reward: "2x EXP (30 mins)" },
-      { code: "SUB2FER999", reward: "2x EXP (20 mins)" },
-      { code: "ENYU_IS_PRO", reward: "2x EXP (20 mins)" },
-      { code: "MAGICBUS", reward: "2x EXP (20 mins)" },
-      { code: "JCWK", reward: "2x EXP (20 mins)" },
-      { code: "STARCODEHEO", reward: "2x EXP (20 mins)" },
-      { code: "BLUXXY", reward: "2x EXP (20 mins)" },
-      { code: "SUB2NOOBMASTER123", reward: "2x EXP (15 mins)" },
-      { code: "SUB2UNCLEKIZARU", reward: "Stat Reset" },
-      { code: "SUB2DAIGROCK", reward: "2x EXP (15 mins)" },
-      { code: "AXIORE", reward: "2x EXP (20 mins)" },
-      { code: "TANTAIGAMING", reward: "2x EXP (15 mins)" },
-      { code: "STRAWHATMAINE", reward: "2x EXP (15 mins)" },
-      { code: "SUB2OFFICIALNOOBIE", reward: "2x EXP (20 mins)" },
-      { code: "THEGREATACE", reward: "2x EXP (20 mins)" },
-      { code: "FUDD10", reward: "1 Beli" },
-      { code: "FUDD10_V2", reward: "2 Beli" },
-      { code: "BIGNEWS", reward: "In-Game Title" }
-    ],
-    expiredCodes: [
-      { code: "TRIPLEABUSE", reward: "2x EXP (20 mins)" },
-      { code: "SEATROLLING", reward: "2x EXP (20 mins)" },
-      { code: "24NOADMIN", reward: "2x EXP (15 mins)" },
-      { code: "ADMIN_TROLL", reward: "2x EXP (20 mins)" },
-      { code: "NEWTROLL", reward: "2x EXP (20 mins)" },
-      { code: "SECRET_ADMIN", reward: "2x EXP (20 mins)" },
-      { code: "EXP_5B", reward: "2x EXP (20 mins)" },
-      { code: "RESET_5B", reward: "Stat Reset" },
-      { code: "3BVISITS", reward: "2x EXP (30 mins)" },
-      { code: "1MLIKES_RESET", reward: "Stat Reset" }
-    ]
-  },
-  {
-    id: "dress-to-impress",
-    rank: 2,
-    title: "Dress To Impress",
-    category: "Social",
-    popularity: "Top Fashion Experience",
-    howToRedeem: "Click the Codes icon (purse/tag) on the left side of the screen, type the code, and press Enter.",
-    activeCodes: [
-      { code: "LANA", reward: "White Shorts, Shirt & Leg Warmers" },
-      { code: "LEAHASHE", reward: "Sweatshirt & Sweatpants" },
-      { code: "LANABOW", reward: "White Bow" },
-      { code: "LANATUTU", reward: "White Tutu Dress" },
-      { code: "IBELLASLAY", reward: "Watermelon Hairstyles" },
-      { code: "ASHLEYBUNNI", reward: "Bunny Slippers" },
-      { code: "SUBM15CY", reward: "Necklace & Eyelashes" },
-      { code: "LABOOTS", reward: "Heeled Boots" },
-      { code: "ITSJUSTNICHOLAS", reward: "Biker Jacket" },
-      { code: "BELALASLAY", reward: "Black Jacket with Pink Top" },
-      { code: "KITTYUUHH", reward: "Black Cat" },
-      { code: "KREEK", reward: "Beanie Hat" },
-      { code: "M3RM4ID", reward: "Mermaid Tail & Top" },
-      { code: "C4LLMEHH4LEY", reward: "Puffy Dress & Bear Headband" },
-      { code: "CHOOPIE10K", reward: "Bunny Bag & Pastel Dress" },
-      { code: "TEKKYOOZ", reward: "White Handbag" },
-      { code: "D1ORST4R", reward: "Bag & Star Bow" },
-      { code: "UMOYAE", reward: "Blue Dress" }
-    ],
-    expiredCodes: [
-      { code: "4BILLION", reward: "Celebration Dress" },
-      { code: "WINTERUPDATE", reward: "Petal Dress" },
-      { code: "NY2025", reward: "New Year Balloons & Hat" },
-      { code: "HAPPYNEWYEAR", reward: "Hanfu Outfit" },
-      { code: "YEAROFTHESNAKE", reward: "Snake Jewelry" },
-      { code: "VALENTINESDAY", reward: "Heart Pattern" },
-      { code: "SWEETHEART", reward: "Sweetheart Set" }
-    ]
-  },
-  {
-    id: "blade-ball",
-    rank: 3,
-    title: "Blade Ball",
-    category: "Action",
-    popularity: "High Competitive Playerbase",
-    howToRedeem: "Click Extra at the top-left, choose Codes, and enter the code.",
-    activeCodes: [
-      { code: "4BVISITS", reward: "Exclusive Sword Skin" },
-      { code: "SHARKATTACK", reward: "Free Spin" },
-      { code: "SUMMERSTARTSHERE", reward: "Free Spin" },
-      { code: "ENERGIZE", reward: "Free Spin" },
-      { code: "REBIRTHLTM", reward: "Rebirth Ticket" },
-      { code: "DRAGONS", reward: "Dragon Ticket" },
-      { code: "ROBLOXCLASSIC", reward: "Hacker Ticket" }
-    ],
-    expiredCodes: [
-      { code: "1.5BVISITS", reward: "Balloons Sword" },
-      { code: "3BVISITS", reward: "3B Celebration Sword" },
-      { code: "2BTHANKS", reward: "Free Spin" },
-      { code: "HALLOWEEN", reward: "Pumpkin Spin" },
-      { code: "WINTERSPIN", reward: "Winter Spin" },
-      { code: "UPDATE.DAY", reward: "Sword Skin" }
-    ]
-  },
-  {
-    id: "fisch",
-    rank: 4,
-    title: "Fisch",
-    category: "Simulator",
-    popularity: "High Active Simulator",
-    howToRedeem: "Open the top Menu button, scroll down to the Codes section, type the code, and press Enter.",
-    activeCodes: [
-      { code: "RFG", reward: "Instant Catchers & Cash" },
-      { code: "CARBON", reward: "Carbon Bobber" },
-      { code: "SORRYGUYS", reward: "2x Kraken Tentacles & Cash" },
-      { code: "ATLANTEANSTORM", reward: "2x Hangman's Hook & Cash" },
-      { code: "GOLDENTIDE", reward: "2,000 Cash & Instant Catchers" },
-      { code: "NewYear", reward: "2x Holly Berry & 1,000 Cash" },
-      { code: "NorthernExpedition", reward: "1,000 Cash & Bait" }
-    ],
-    expiredCodes: [
-      { code: "200M", reward: "1,500 Cash & Bait" },
-      { code: "100M", reward: "1,500 Cash & Lure" },
-      { code: "FischFright2024", reward: "Candy Corn Bobber" },
-      { code: "ThankYouFollowers", reward: "2,000 Cash & Bait" },
-      { code: "Prehistoric", reward: "1,500 Cash" },
-      { code: "TheDepths", reward: "3x Weird Algae" }
-    ]
-  },
-  {
-    id: "rivals",
-    rank: 5,
-    title: "RIVALS",
-    category: "Action",
-    popularity: "Top FPS Shooter",
-    howToRedeem: "Open the Shop menu, select Rewards at the top, and enter the code at the bottom.",
-    activeCodes: [
-      { code: "COMMUNITY8", reward: "Community Wrap" },
-      { code: "COMMUNITY7", reward: "Community Wrap" },
-      { code: "COMMUNITY6", reward: "Community Wrap" },
-      { code: "BONUS", reward: "1 Key" }
-    ],
-    expiredCodes: [
-      { code: "100MVISITS", reward: "Charm & Keys" },
-      { code: "COMMUNITY5", reward: "Community Wrap" },
-      { code: "COMMUNITY4", reward: "Community Wrap" },
-      { code: "THANKYOU_1BVISITS!", reward: "1B Wrap" },
-      { code: "RELEASE", reward: "1 Key" }
-    ]
-  },
-  {
-    id: "king-legacy",
-    rank: 6,
-    title: "King Legacy",
-    category: "Anime",
-    popularity: "Top One Piece RPG",
-    howToRedeem: "Open Menu at top-left, click Settings (Gear icon), and enter the code in the box.",
-    activeCodes: [
-      { code: "Peodiz", reward: "100,000 Beli" },
-      { code: "2MFAV", reward: "Stat Reset" },
-      { code: "DinoxLive", reward: "100,000 Beli" },
-      { code: "Peodiz10k", reward: "10 Gems" },
-      { code: "WELCOMETOKINGLEGACY", reward: "2x EXP (30 mins)" },
-      { code: "FREESTATSRESET", reward: "Stat Reset" },
-      { code: "DOUGHAWAKENING", reward: "2x EXP (20 mins)" },
-      { code: "PLAYKINGLEGACYFOR10GEMS", reward: "10 Gems" }
-    ],
-    expiredCodes: [
-      { code: "UPDATE6", reward: "10 Copper Keys" },
-      { code: "UPDATE5", reward: "5 Copper Keys" },
-      { code: "1MLikes", reward: "10 Gems" },
-      { code: "UPDATE4.7", reward: "20 Gems" },
-      { code: "Halloween2023", reward: "10 Gems" }
-    ]
-  },
-  {
-    id: "blue-lock-rivals",
-    rank: 7,
-    title: "Blue Lock: Rivals",
-    category: "Action",
-    popularity: "Trending Anime Sports",
-    howToRedeem: "Join the official Roblox group, then click Codes at the bottom of the lobby.",
-    activeCodes: [
-      { code: "300KLIKES", reward: "Lucky Spins & Cash" },
-      { code: "250KLIKES", reward: "Lucky Spins" },
-      { code: "200CRAZY", reward: "Spins & Cash" },
-      { code: "150KWOW", reward: "Spins & Cash" }
-    ],
-    expiredCodes: [
-      { code: "100KLIKES", reward: "5 Spins" },
-      { code: "70KLIKES", reward: "Spins" },
-      { code: "40KLIKES", reward: "Spins" },
-      { code: "RELEASE", reward: "Cash & Spins" }
-    ]
-  },
-  {
-    id: "anime-vanguards",
-    rank: 8,
-    title: "Anime Vanguards",
-    category: "Anime",
-    popularity: "Popular Anime TD",
-    howToRedeem: "Click the Codes button on the right side of the lobby screen and enter the code.",
-    activeCodes: [
-      { code: "THXFOR1MLIKES", reward: "Gems & Trait Rerolls" },
-      { code: "SALTERUPDATE", reward: "Gems & Rerolls" },
-      { code: "BYEBYE", reward: "Gems & Stat Chips" },
-      { code: "DELAYGUARDS", reward: "3,000 Gems" }
-    ],
-    expiredCodes: [
-      { code: "RELEASE", reward: "500 Gems" },
-      { code: "10KLIKES", reward: "350 Gems" },
-      { code: "100KLIKES", reward: "500 Gems" },
-      { code: "300KLIKES", reward: "900 Gems" },
-      { code: "800KLIKES", reward: "Trait Rerolls" }
-    ]
-  },
-  {
-    id: "anime-defenders",
-    rank: 9,
-    title: "Anime Defenders",
-    category: "Anime",
-    popularity: "Popular Anime TD",
-    howToRedeem: "Click the '...' menu on the top-left, select Codes, and redeem.",
-    activeCodes: [
-      { code: "MEMBEREREBREWR", reward: "400 Gems" },
-      { code: "ATLAST", reward: "500 Gems" },
-      { code: "NEWREALITY", reward: "650 Gems" },
-      { code: "REDONE", reward: "650 Gems" },
-      { code: "ELEMENTS", reward: "650 Gems" },
-      { code: "SKILLTREES", reward: "650 Gems" }
-    ],
-    expiredCodes: [
-      { code: "RELEASE2024", reward: "500 Gems" },
-      { code: "200Kholymoly", reward: "1,000 Gems" },
-      { code: "100KCLICKS", reward: "500 Gems" },
-      { code: "UPDATE2", reward: "500 Gems" }
-    ]
-  },
-  {
     id: "shindo-life",
-    rank: 10,
+    rank: 1,
     title: "Shindo Life",
     category: "Anime",
-    popularity: "Classic Naruto RPG",
-    howToRedeem: "Open the Edit menu before joining a server and enter the code at the top-right.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Edit menu before joining a server and enter the code in the top-right box.",
     activeCodes: [
-      { code: "RELLGIFT!", reward: "Spins & RELL Coins" },
-      { code: "2024RELL!", reward: "Free Spins" },
-      { code: "RELLbestBrothers!", reward: "Spins & Coins" },
-      { code: "RellSeasReal!", reward: "Spins & Coins" }
+      { code: "ThankYouForPatience250Patch!", reward: "Active Code Reward" },
+      { code: "LetsGOOOO40k!", reward: "Active Code Reward" },
+      { code: "FixUpdateIsOutEarly!", reward: "Active Code Reward" },
+      { code: "20NewCloaksAdded!", reward: "Active Code Reward" },
+      { code: "NewBugPatchandFixes250!", reward: "Active Code Reward" },
+      { code: "NewFREEFALLings2026!", reward: "Active Code Reward" },
+      { code: "FixingShindoBuggyTimes!", reward: "Active Code Reward" },
+      { code: "TickDamageBugs!", reward: "Active Code Reward" },
+      { code: "PatchUpdate249point5!", reward: "Active Code Reward" },
+      { code: "FACEIDFIXUPD!", reward: "Active Code Reward" },
+      { code: "2mLikesC0d3d!", reward: "Active Code Reward" },
+      { code: "RELLGems!", reward: "Active Code Reward" },
+      { code: "RELLGIFTbag!", reward: "Active Code Reward" },
+      { code: "RELLGIFTsc!", reward: "Active Code Reward" },
+      { code: "OneOfaKind!", reward: "Active Code Reward" },
+      { code: "ItsTrulyLegendary!", reward: "Active Code Reward" },
+      { code: "IsTheNextinLine!", reward: "Active Code Reward" },
+      { code: "FutureAndRELLSeas!", reward: "Active Code Reward" },
+      { code: "theWorkloadSeems!", reward: "Active Code Reward" },
+      { code: "neverENDING!", reward: "Active Code Reward" },
+      { code: "RELLSeasMovie3!", reward: "Active Code Reward" },
+      { code: "beforeWerecord!", reward: "Active Code Reward" },
+      { code: "WeGotaLotofTestingtoDo!", reward: "Active Code Reward" },
+      { code: "ofOurGames!", reward: "Active Code Reward" },
+      { code: "forTheFuture!", reward: "Active Code Reward" },
+      { code: "WePerfectedRELLSeas!", reward: "Active Code Reward" },
+      { code: "BoredomWillBeRescued!", reward: "Active Code Reward" },
+      { code: "TheCommunitygonnaEat!", reward: "Active Code Reward" },
+      { code: "ThisPlatformaintReady!", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "Shindo2023!", reward: "500 Spins" },
-      { code: "BorutoUzumaki!", reward: "10,000 RELL Coins" },
-      { code: "DragonScammer!", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "bee-swarm-simulator",
-    rank: 11,
-    title: "Bee Swarm Simulator",
-    category: "Simulator",
-    popularity: "Classic Active Simulator",
-    howToRedeem: "Click the Gear icon at top-left and type the code into the Promo Codes box.",
-    activeCodes: [
-      { code: "38217", reward: "5 Tickets" },
-      { code: "Bopmaster", reward: "5 Tickets" },
-      { code: "Buzz", reward: "5,000 Honey" },
-      { code: "Cog", reward: "5 Tickets" },
-      { code: "Connoisseur", reward: "5 Tickets" },
-      { code: "Crawlers", reward: "5 Tickets" },
-      { code: "Nectar", reward: "5,000 Honey" },
-      { code: "Roof", reward: "5 Tickets" },
-      { code: "Wax", reward: "5 Tickets & 5,000 Honey" },
-      { code: "ClubBean", reward: "Magic Bean & Pineapple Patch Boost" }
-    ],
-    expiredCodes: [
-      { code: "6irthday", reward: "Super Smoothie & Boosts" },
-      { code: "Beesmas2024", reward: "Snowflakes & Boosts" },
-      { code: "15MMembers", reward: "Red Balloon & Marshmallow Bee" },
-      { code: "2Billion", reward: "Honeyday Event Buff" }
-    ]
-  },
-  {
-    id: "pet-simulator-99",
-    rank: 12,
-    title: "Pet Simulator 99!",
-    category: "Simulator",
-    popularity: "Top Pet Simulator",
-    howToRedeem: "Open the Exclusive Shop menu, scroll to the very bottom, and click Redeem.",
-    activeCodes: [
-      { code: "DPETSIM99", reward: "Exclusive Merch Gift" }
-    ],
-    expiredCodes: [
-      { code: "PET99LAUNCH", reward: "Coins Boost" },
-      { code: "HAPPYNEWYEAR", reward: "Diamonds & Potions" }
-    ]
-  },
-  {
-    id: "doors",
-    rank: 13,
-    title: "DOORS",
+    id: "azure-latch",
+    rank: 2,
+    title: "Azure Latch",
     category: "Action",
-    popularity: "Popular Horror Survival",
-    howToRedeem: "Click Shop on the left side of the lobby and enter the code in the top box.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes menu in-game, paste the code, and confirm.",
     activeCodes: [
-      { code: "SCREECHSUCKS", reward: "25 Knobs" }
+      { code: "REALLY_SMALL_UPDATE_SORRY", reward: "Active Code Reward" },
+      { code: "AARIN2", reward: "Active Code Reward" },
+      { code: "SIKEE", reward: "Active Code Reward" },
+      { code: "AARIN67", reward: "Active Code Reward" },
+      { code: "BRAZILFORDELAY", reward: "Active Code Reward" },
+      { code: "WOOOPY", reward: "Active Code Reward" },
+      { code: "BambamBoom", reward: "Active Code Reward" },
+      { code: "10MOREMINS", reward: "Active Code Reward" },
+      { code: "WOWZIE", reward: "Active Code Reward" },
+      { code: "AARIN1", reward: "Active Code Reward" },
+      { code: "YOENJOYTHISCODE", reward: "Active Code Reward" },
+      { code: "SORRYFORRESTART", reward: "Active Code Reward" },
+      { code: "RINSOONSTAYTUNED", reward: "Active Code Reward" },
+      { code: "HITBOXESFIXED", reward: "Active Code Reward" },
+      { code: "KAISERISNEXTWEEKNOWORRIES", reward: "Active Code Reward" },
+      { code: "BAROUTSPECIAL", reward: "Active Code Reward" },
+      { code: "MAYBE", reward: "Active Code Reward" },
+      { code: "BROTHERNOAH", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "5B", reward: "105 Knobs & Revive" },
-      { code: "4B", reward: "Knobs & Revive" },
-      { code: "THEHUNT", reward: "100 Knobs & Revive" },
-      { code: "THREE", reward: "Knobs & Revive" }
-    ]
-  },
-  {
-    id: "all-star-tower-defense",
-    rank: 14,
-    title: "All Star Tower Defense",
-    category: "Anime",
-    popularity: "Classic Anime TD",
-    howToRedeem: "Click the Gear icon at top-left and enter the code in the bottom box.",
-    activeCodes: [
-      { code: "miniupd393", reward: "140 Stardust & 8,000 Gems" },
-      { code: "tradingupdate", reward: "140 Stardust & 8,000 Gems" },
-      { code: "Tsukuyomi2024", reward: "140 Stardust & 4,500 Gems" }
-    ],
-    expiredCodes: [
-      { code: "newupdate1121", reward: "200 Stardust" },
-      { code: "thankyoufor6bvisits", reward: "475 Stardust & 9,500 Gems" },
-      { code: "2yearanniversary", reward: "Gems & Stardust" }
-    ]
-  },
-  {
-    id: "arsenal",
-    rank: 15,
-    title: "Arsenal",
-    category: "Action",
-    popularity: "Classic FPS Arena",
-    howToRedeem: "Click the Twitter bird icon at the bottom-left of the main menu.",
-    activeCodes: [
-      { code: "EPRIKA", reward: "Eprika Announcer" },
-      { code: "FLAMINGO", reward: "Flamingo Announcer" },
-      { code: "JOHN", reward: "John Announcer" },
-      { code: "PET", reward: "PetrifyTV Announcer" },
-      { code: "ANNA", reward: "Anna Skin" },
-      { code: "POKE", reward: "Poke Skin" },
-      { code: "CBROX", reward: "Phoenix Skin" },
-      { code: "ROLVE", reward: "Fanboy Skin" }
-    ],
-    expiredCodes: [
-      { code: "GARCELLO", reward: "Garcello Skin & Kill Effect" },
-      { code: "GOODNIGHT", reward: "Teleport Badge" },
-      { code: "BLOXY", reward: "Money" }
-    ]
-  },
-  {
-    id: "peroxide",
-    rank: 16,
-    title: "Peroxide",
-    category: "Anime",
-    popularity: "Popular Bleach RPG",
-    howToRedeem: "Open Settings via the top-left icon and enter the code into the text box.",
-    activeCodes: [
-      { code: "320kLikesThanks", reward: "Product Essence" }
-    ],
-    expiredCodes: [
-      { code: "250kLikesWungus", reward: "15 Product Essence" },
-      { code: "200kLikes", reward: "Product Essence" },
-      { code: "150kLikes", reward: "Product Essence" }
-    ]
-  },
-  {
-    id: "project-slayers",
-    rank: 17,
-    title: "Project Slayers",
-    category: "Anime",
-    popularity: "Demon Slayer RPG",
-    howToRedeem: "Press M to open the Menu, go to Settings/Codes, and type the code.",
-    activeCodes: [
-      { code: "SLAYER2024", reward: "Spins & Yen" }
-    ],
-    expiredCodes: [
-      { code: "EASTER2023", reward: "Spins" },
-      { code: "HALLOWEEN2023", reward: "Spins & Wen" }
-    ]
-  },
-  {
-    id: "grand-piece-online",
-    rank: 18,
-    title: "Grand Piece Online",
-    category: "Anime",
-    popularity: "One Piece Action RPG",
-    howToRedeem: "Open the Menu at top-left and enter the code in the code box.",
-    activeCodes: [
-      { code: "GPOFREE", reward: "Stat Reset & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "UPDATE6GPO", reward: "Race Reroll" },
-      { code: "500KLIKES", reward: "Legendary Chest" }
-    ]
+    expiredCodes: []
   },
   {
     id: "fruit-battlegrounds",
-    rank: 19,
+    rank: 3,
     title: "Fruit Battlegrounds",
     category: "Anime",
-    popularity: "Arena Fruit Fighter",
-    howToRedeem: "Click Spin on the main menu and enter the code at the bottom-left.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Spin on the main menu and enter the code in the bottom-left box.",
     activeCodes: [
-      { code: "FREESPINS!", reward: "Gems & Spins" }
+      { code: "1M140KWOWZA", reward: "Active Code Reward" },
+      { code: "EVENHIGHER!", reward: "Active Code Reward" },
+      { code: "HIGHER1M120K", reward: "Active Code Reward" },
+      { code: "YOO1M110K!", reward: "Active Code Reward" },
+      { code: "OMGUPDATE22", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "LAGHACK", reward: "Gems" },
-      { code: "500K!", reward: "Gems & Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "a-one-piece-game",
-    rank: 20,
-    title: "A One Piece Game",
-    category: "Anime",
-    popularity: "One Piece Adventure RPG",
-    howToRedeem: "Click Menu at bottom-left, open Settings, and type the code.",
-    activeCodes: [
-      { code: "AOPG2024", reward: "Race Spins & Beli" }
-    ],
-    expiredCodes: [
-      { code: "RELEASEAOPG", reward: "Cash" },
-      { code: "100KLIKES", reward: "Race Spins" }
-    ]
-  },
-  {
-    id: "anime-dimensions-simulator",
-    rank: 21,
-    title: "Anime Dimensions Simulator",
-    category: "Anime",
-    popularity: "Dungeon Simulator",
-    howToRedeem: "Stand near the Codes area in the lobby or open the Codes menu.",
-    activeCodes: [
-      { code: "DIMENSIONBOOST", reward: "Gems & Raid Tokens" }
-    ],
-    expiredCodes: [
-      { code: "ADS100K", reward: "Gems" },
-      { code: "2023DIM", reward: "Gems & Tokens" }
-    ]
-  },
-  {
-    id: "anime-fighters-simulator",
-    rank: 22,
-    title: "Anime Fighters Simulator",
-    category: "Anime",
-    popularity: "Classic Anime Pet Sim",
-    howToRedeem: "Click the Twitter bird icon on the left side of the screen.",
-    activeCodes: [
-      { code: "FIGHTERBOOST", reward: "Yen & Luck Boost" }
-    ],
-    expiredCodes: [
-      { code: "AFS2023", reward: "Tokens" },
-      { code: "1MGROUP", reward: "Yen & Boosts" }
-    ]
-  },
-  {
-    id: "anime-last-stand",
-    rank: 23,
-    title: "Anime Last Stand",
-    category: "Anime",
-    popularity: "Anime Tower Defense",
-    howToRedeem: "Walk to the Codes zone in the lobby or click Codes on the right HUD.",
-    activeCodes: [
-      { code: "ALSUPDATE", reward: "Emeralds & Rerolls" }
-    ],
-    expiredCodes: [
-      { code: "ALSRELEASE", reward: "Emeralds" },
-      { code: "100KLIKES", reward: "Emeralds & Rerolls" }
-    ]
-  },
-  {
-    id: "pet-catchers",
-    rank: 24,
-    title: "Pet Catchers",
-    category: "Simulator",
-    popularity: "Pet Adventure Sim",
-    howToRedeem: "Open Codes from the side menu and enter the code.",
-    activeCodes: [
-      { code: "CATCHER100", reward: "Potions & Gems" }
-    ],
-    expiredCodes: [
-      { code: "CATCHLAUNCH", reward: "Gems" },
-      { code: "50KLIKES", reward: "Potions" }
-    ]
-  },
-  {
-    id: "mining-simulator-2",
-    rank: 25,
-    title: "Mining Simulator 2",
-    category: "Simulator",
-    popularity: "Underground Mining Game",
-    howToRedeem: "Click Codes on the side menu and type the code.",
-    activeCodes: [
-      { code: "MINERBOOST", reward: "Crates & Gems" }
-    ],
-    expiredCodes: [
-      { code: "MINE100M", reward: "Gems" },
-      { code: "RELEASE2", reward: "Crates" }
-    ]
-  },
-  {
-    id: "gym-league",
-    rank: 26,
-    title: "Gym League",
-    category: "Simulator",
-    popularity: "Bodybuilding Sim",
-    howToRedeem: "Click Codes on the side menu and enter the code.",
-    activeCodes: [
-      { code: "GYMBOOST", reward: "Cash & Potions" }
-    ],
-    expiredCodes: [
-      { code: "GYMLEAGUE100K", reward: "Cash" },
-      { code: "RELEASEGYM", reward: "Potions" }
-    ]
-  },
-  {
-    id: "pets-go",
-    rank: 27,
-    title: "Pets GO",
-    category: "Simulator",
-    popularity: "RNG Pet Simulator",
-    howToRedeem: "Open the Exclusive Shop or Codes menu to redeem.",
-    activeCodes: [
-      { code: "PETSGO2024", reward: "Potions & Coins" }
-    ],
-    expiredCodes: [
-      { code: "PETSGOSTART", reward: "Coins" },
-      { code: "100KGO", reward: "Potions" }
-    ]
-  },
-  {
-    id: "phantom-forces",
-    rank: 28,
-    title: "Phantom Forces",
+    id: "untitled-boxing-game",
+    rank: 4,
+    title: "Untitled Boxing Game",
     category: "Action",
-    popularity: "Tactical FPS Shooter",
-    howToRedeem: "Enter codes in the bottom-right box of the main menu.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes tab from the side menu, type the code, and redeem.",
     activeCodes: [
-      { code: "PFGIFT", reward: "Credits" }
+      { code: "akuma", reward: "Active Code Reward" },
+      { code: "ragingdemon", reward: "Active Code Reward" },
+      { code: "streetfighter", reward: "Active Code Reward" },
+      { code: "terror", reward: "Active Code Reward" },
+      { code: "dragonfish", reward: "Active Code Reward" },
+      { code: "lovefromubg", reward: "Active Code Reward" },
+      { code: "100KCASH", reward: "Active Code Reward" },
+      { code: "dualemotes", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "PF2023", reward: "Credits" },
-      { code: "1BILLION", reward: "Credits" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "bad-business",
-    rank: 29,
-    title: "Bad Business",
-    category: "Action",
-    popularity: "Fast-Paced Shooter",
-    howToRedeem: "Click Codes on the main menu and enter the code.",
+    id: "anime-vanguards",
+    rank: 5,
+    title: "Anime Vanguards",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click the Codes button in the lobby, enter the code, and claim rewards.",
     activeCodes: [
-      { code: "BADBOOST", reward: "Credits & Charms" }
+      { code: "YouSayRun", reward: "Active Code Reward" },
+      { code: "Union", reward: "Active Code Reward" },
+      { code: "EternalPuppet", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "BB2023", reward: "Credits" },
-      { code: "500KBB", reward: "Charms" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "zombie-attack",
-    rank: 30,
-    title: "Zombie Attack",
-    category: "Action",
-    popularity: "Wave Shooter Game",
-    howToRedeem: "Click Codes on the main menu and submit.",
-    activeCodes: [
-      { code: "ZOMBIEGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "ZOMBIE2023", reward: "Coins" },
-      { code: "100KZOMBIE", reward: "Gems" }
-    ]
-  },
-  {
-    id: "driving-empire",
-    rank: 31,
-    title: "Driving Empire",
-    category: "Action",
-    popularity: "Top Vehicle Simulator",
-    howToRedeem: "Click the Gear icon at bottom-left and open Codes.",
-    activeCodes: [
-      { code: "CARCRUSHERS", reward: "50,000 Cash" }
-    ],
-    expiredCodes: [
-      { code: "950KLIKES", reward: "Cash Reward" },
-      { code: "850KLIKES", reward: "Cash Reward" }
-    ]
-  },
-  {
-    id: "build-a-boat-for-treasure",
-    rank: 32,
-    title: "Build A Boat For Treasure",
-    category: "Simulator",
-    popularity: "Classic Builder Sim",
-    howToRedeem: "Open Settings (Gear icon) and scroll to Redeem Code.",
-    activeCodes: [
-      { code: "hi", reward: "5 Gold" },
-      { code: "Squid Army", reward: "22x Ice & 22x Gold" }
-    ],
-    expiredCodes: [
-      { code: "1B", reward: "Fireworks & Blocks" },
-      { code: "=D", reward: "5 Gold" }
-    ]
-  },
-  {
-    id: "livetopia",
-    rank: 33,
-    title: "Livetopia",
+    id: "dress-to-impress",
+    rank: 6,
+    title: "Dress To Impress",
     category: "Social",
-    popularity: "Popular Family Roleplay",
-    howToRedeem: "Open Settings and click Redeem Code.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click the Codes icon on the left side of the screen, enter the code, and press Enter.",
     activeCodes: [
-      { code: "Livetopia", reward: "Special In-game Gift" }
+      { code: "3YEARS", reward: "Active Code Reward" },
+      { code: "ANNIVERSARY", reward: "Active Code Reward" },
+      { code: "LANADOLLDRESS", reward: "Active Code Reward" },
+      { code: "CA11MEHHALEY", reward: "Active Code Reward" },
+      { code: "CH00P1E_B4CK_AGA1N", reward: "Active Code Reward" },
+      { code: "VANILLAMACE", reward: "Active Code Reward" },
+      { code: "PIXIIUWU", reward: "Active Code Reward" },
+      { code: "ANGELT4NKED", reward: "Active Code Reward" },
+      { code: "3NCHANTEDD1ZZY", reward: "Active Code Reward" },
+      { code: "ELLA", reward: "Active Code Reward" },
+      { code: "1CON1CF4TMA", reward: "Active Code Reward" },
+      { code: "MEGANPLAYSBOOTS", reward: "Active Code Reward" },
+      { code: "S3M_0W3N_Y4Y", reward: "Active Code Reward" },
+      { code: "D1ORST4R", reward: "Active Code Reward" },
+      { code: "UMOYAE", reward: "Active Code Reward" },
+      { code: "KREEK", reward: "Active Code Reward" },
+      { code: "KITTYUUHH", reward: "Active Code Reward" },
+      { code: "BELALASLAY", reward: "Active Code Reward" },
+      { code: "M3RM4ID", reward: "Active Code Reward" },
+      { code: "ITSJUSTNICHOLAS", reward: "Active Code Reward" },
+      { code: "LANABOW", reward: "Active Code Reward" },
+      { code: "LEAHASHE", reward: "Active Code Reward" },
+      { code: "LANA", reward: "Active Code Reward" },
+      { code: "TEKKYOOZ", reward: "Active Code Reward" },
+      { code: "LABOOTS", reward: "Active Code Reward" },
+      { code: "SUBM15CY", reward: "Active Code Reward" },
+      { code: "IBELLASLAY", reward: "Active Code Reward" },
+      { code: "ASHLEYBUNNI", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "2023TOP", reward: "Trophy Item" },
-      { code: "NEWYEAR2024", reward: "Cash & Gift" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "drive-world",
-    rank: 34,
-    title: "Drive World",
-    category: "Action",
-    popularity: "Popular Racing Game",
-    howToRedeem: "Click the Gear icon on the left and open Promo Codes.",
-    activeCodes: [
-      { code: "100K", reward: "35,000 Cash" }
-    ],
-    expiredCodes: [
-      { code: "ONEMILLION", reward: "Cash & Rim" },
-      { code: "500K", reward: "Cash Reward" }
-    ]
-  },
-  {
-    id: "vehicle-legends",
-    rank: 35,
-    title: "Vehicle Legends",
-    category: "Action",
-    popularity: "Popular Racing Game",
-    howToRedeem: "Click the Twitter bird icon on the right side.",
-    activeCodes: [
-      { code: "thxfor250k", reward: "50,000 Cash" }
-    ],
-    expiredCodes: [
-      { code: "V3H1CL3", reward: "25,000 Cash" },
-      { code: "100M", reward: "Cash Reward" }
-    ]
-  },
-  {
-    id: "arm-wrestle-simulator",
-    rank: 36,
-    title: "Arm Wrestle Simulator",
-    category: "Simulator",
-    popularity: "Popular Clicker Sim",
-    howToRedeem: "Click Codes on the right-hand menu.",
-    activeCodes: [
-      { code: "200m", reward: "5% Strength Boost" }
-    ],
-    expiredCodes: [
-      { code: "SECRET", reward: "Sand Egg" },
-      { code: "100m", reward: "Strength Boost" }
-    ]
-  },
-  {
-    id: "strongman-simulator",
-    rank: 37,
-    title: "Strongman Simulator",
-    category: "Simulator",
-    popularity: "Popular Gym Sim",
-    howToRedeem: "Click the Twitter icon on the left side.",
-    activeCodes: [
-      { code: "strongman", reward: "Pet" },
-      { code: "100M", reward: "2x Energy Boost" }
-    ],
-    expiredCodes: [
-      { code: "25k", reward: "2x Workout Boost" },
-      { code: "10k", reward: "Energy Boost" }
-    ]
-  },
-  {
-    id: "muscle-legends",
-    rank: 38,
-    title: "Muscle Legends",
-    category: "Simulator",
-    popularity: "Classic Fitness Sim",
-    howToRedeem: "Click the blue Codes button on the right.",
-    activeCodes: [
-      { code: "epicreward500", reward: "500 Gems" },
-      { code: "frostgems10", reward: "10,000 Gems" }
-    ],
-    expiredCodes: [
-      { code: "2024MUSCLE", reward: "Gems Boost" },
-      { code: "spacegems50", reward: "5,000 Gems" }
-    ]
-  },
-  {
-    id: "ninja-legends",
-    rank: 39,
-    title: "Ninja Legends",
-    category: "Simulator",
-    popularity: "Classic Ninja Sim",
-    howToRedeem: "Click the blue Codes button on the top-right.",
-    activeCodes: [
-      { code: "zenmaster15K", reward: "15,000 Chi" }
-    ],
-    expiredCodes: [
-      { code: "ninja2023", reward: "Coins" },
-      { code: "epichail10k", reward: "10,000 Chi" }
-    ]
-  },
-  {
-    id: "legends-of-speed",
-    rank: 40,
-    title: "Legends Of Speed",
-    category: "Simulator",
-    popularity: "Classic Speed Sim",
-    howToRedeem: "Click the blue Codes button on the right.",
-    activeCodes: [
-      { code: "speedchampion000", reward: "5,000 Gems" }
-    ],
-    expiredCodes: [
-      { code: "FAST2023", reward: "Gems" },
-      { code: "hyper250", reward: "Gems" }
-    ]
-  },
-  {
-    id: "bubble-gum-simulator-infinity",
-    rank: 41,
-    title: "Bubble Gum Simulator INFINITY",
-    category: "Simulator",
-    popularity: "Popular Bubble Sim",
-    howToRedeem: "Open Codes from the side menu.",
-    activeCodes: [
-      { code: "INFINITYGUM", reward: "Gems & Potions" }
-    ],
-    expiredCodes: [
-      { code: "INFOLANCH", reward: "Gems" },
-      { code: "GUM100K", reward: "Potions" }
-    ]
-  },
-  {
-    id: "anime-spirits",
-    rank: 42,
-    title: "Anime Spirits",
+    id: "kaizen",
+    rank: 7,
+    title: "Kaizen",
     category: "Anime",
-    popularity: "Anime Action RPG",
-    howToRedeem: "Click Codes button on the screen and submit.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes option in the menu and enter the code.",
     activeCodes: [
-      { code: "SPIRITSGIFT", reward: "Gems & Spins" }
+      { code: "NewSkillTree!", reward: "Active Code Reward" },
+      { code: "HALLOWEEN2", reward: "Active Code Reward" },
+      { code: "Halloween!", reward: "Active Code Reward" },
+      { code: "DELAYZEN", reward: "Active Code Reward" },
+      { code: "TojiAwakens!", reward: "Active Code Reward" },
+      { code: "KaizenQuality!", reward: "Active Code Reward" },
+      { code: "GetoRaid", reward: "Active Code Reward" },
+      { code: "TodoDely", reward: "Active Code Reward" },
+      { code: "TodoUpd!", reward: "Active Code Reward" },
+      { code: "Unban!", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "SPIRITS100K", reward: "Gems" },
-      { code: "SPIRITSUPDATE", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "sorcerer-battlegrounds",
-    rank: 43,
-    title: "Sorcerer Battlegrounds",
+    id: "type-soul",
+    rank: 8,
+    title: "Type Soul",
     category: "Anime",
-    popularity: "Jujutsu Action Fighter",
-    howToRedeem: "Check the top menu for Codes if enabled during updates.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Settings/Codes menu and type the code exactly as shown.",
     activeCodes: [
-      { code: "SORCERERWIN", reward: "Cash & Spins" }
+      { code: "evilhalloweencode", reward: "Active Code Reward" },
+      { code: "waittypesoulistillneedyou", reward: "Active Code Reward" },
+      { code: "NglImmaTakeANapLmk", reward: "Active Code Reward" },
+      { code: "TrulyBeenATypeSoul", reward: "Active Code Reward" },
+      { code: "Cristi2026", reward: "Active Code Reward" },
+      { code: "TypeBugIsMYFavouriteGame", reward: "Active Code Reward" },
+      { code: "PALACEUPDATE2060", reward: "Active Code Reward" },
+      { code: "BalanceStage", reward: "Active Code Reward" },
+      { code: "TheSecretIsInUpdateLogs", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "SORCERERBETA", reward: "Cash" },
-      { code: "100KSORCERER", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "clicking-simulator",
-    rank: 44,
-    title: "Clicking Simulator",
-    category: "Simulator",
-    popularity: "Tap & Hatch Sim",
-    howToRedeem: "Click the Codes icon on the left side.",
-    activeCodes: [
-      { code: "CLICKBOOST", reward: "Clicks & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "CLICK10M", reward: "Clicks" },
-      { code: "CLICKLAUNCH", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "tapping-legends-x",
-    rank: 45,
-    title: "Tapping Legends X",
-    category: "Simulator",
-    popularity: "Popular Tapping Game",
-    howToRedeem: "Click Codes on the right side of the screen.",
-    activeCodes: [
-      { code: "TAPBOOSTX", reward: "Taps & Luck" }
-    ],
-    expiredCodes: [
-      { code: "TAPX100M", reward: "Boosts" },
-      { code: "TAPXRELEASE", reward: "Taps" }
-    ]
-  },
-  {
-    id: "sword-factory-x",
-    rank: 46,
-    title: "Sword Factory X",
-    category: "Simulator",
-    popularity: "Weapon Crafting Sim",
-    howToRedeem: "Click Codes on the side menu and enter the code.",
-    activeCodes: [
-      { code: "SWORDCRAFT", reward: "Gems & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "SWORDX50K", reward: "Gems" },
-      { code: "SWORDXLAUNCH", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "bubble-gum-simulator",
-    rank: 47,
-    title: "Bubble Gum Simulator",
-    category: "Simulator",
-    popularity: "Classic Bubble Sim",
-    howToRedeem: "Click the Twitter bird icon on the screen.",
-    activeCodes: [
-      { code: "BUBBLEGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "BGS2022", reward: "Coins" },
-      { code: "BGS100M", reward: "Gems" }
-    ]
-  },
-  {
-    id: "treasure-quest",
-    rank: 48,
-    title: "Treasure Quest",
-    category: "Simulator",
-    popularity: "Dungeon Loot RPG",
-    howToRedeem: "Click the Twitter bird icon on the left side.",
-    activeCodes: [
-      { code: "TREASUREGIFT", reward: "Gold & Keys" }
-    ],
-    expiredCodes: [
-      { code: "DUNGEON2023", reward: "Gold" },
-      { code: "TREASURE100K", reward: "Keys" }
-    ]
-  },
-  {
-    id: "anime-crusaders-x",
-    rank: 49,
-    title: "Anime Crusaders X",
-    category: "Anime",
-    popularity: "Active Anime Strategy",
-    howToRedeem: "Open the Codes button on the side HUD and enter the code.",
-    activeCodes: [
-      { code: "CRUSADERBOOST", reward: "Gems & Rerolls" }
-    ],
-    expiredCodes: [
-      { code: "CRUSADER50K", reward: "Gems" },
-      { code: "CRUSADERLAUNCH", reward: "Gems" }
-    ]
-  },
-  {
-    id: "anime-pixel-legends",
-    rank: 50,
-    title: "Anime Pixel Legends",
-    category: "Anime",
-    popularity: "High Peak Player Count",
-    howToRedeem: "Open the Codes menu on the screen, enter a valid code, and redeem.",
-    activeCodes: [
-      { code: "PIXELBOOST", reward: "Gems & Spins" }
-    ],
-    expiredCodes: [
-      { code: "PIXEL100K", reward: "Gems" },
-      { code: "PIXELLAUNCH", reward: "Spins" }
-    ]
-  },
-  {
-    id: "volleyball-legends",
-    rank: 51,
-    title: "Volleyball Legends",
+    id: "hunty-zombie",
+    rank: 9,
+    title: "Hunty Zombie",
     category: "Action",
-    popularity: "Trending Sports Game",
-    howToRedeem: "Open the Codes button in the lobby and enter the code.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu or lobby screen and redeem.",
     activeCodes: [
-      { code: "SPIKEBOOST", reward: "Spins & Yen" }
+      { code: "NewEndless!", reward: "Active Code Reward" },
+      { code: "NewCampaign!", reward: "Active Code Reward" },
+      { code: "WinterStar!", reward: "Active Code Reward" },
+      { code: "Frostess!", reward: "Active Code Reward" },
+      { code: "FieryQueen!", reward: "Active Code Reward" },
+      { code: "ChristmasSoon!", reward: "Active Code Reward" },
+      { code: "GRANDMASTER", reward: "Active Code Reward" },
+      { code: "NOGUILDNEEDED", reward: "Active Code Reward" },
+      { code: "Shadow!", reward: "Active Code Reward" },
+      { code: "Kurumi!", reward: "Active Code Reward" },
+      { code: "NewShop!", reward: "Active Code Reward" },
+      { code: "LastMinuteClutch!", reward: "Active Code Reward" },
+      { code: "IronMan!", reward: "Active Code Reward" },
+      { code: "ShinyWeapons!", reward: "Active Code Reward" },
+      { code: "ByeByeCharms!", reward: "Active Code Reward" },
+      { code: "Wow60People!", reward: "Active Code Reward" },
+      { code: "ZZZ!", reward: "Active Code Reward" },
+      { code: "IronManNext!", reward: "Active Code Reward" },
+      { code: "Trigger!", reward: "Active Code Reward" },
+      { code: "BelowZero!", reward: "Active Code Reward" },
+      { code: "MKWoW!", reward: "Active Code Reward" },
+      { code: "GOW!", reward: "Active Code Reward" },
+      { code: "Hope!", reward: "Active Code Reward" },
+      { code: "MKNext!", reward: "Active Code Reward" },
+      { code: "MidWeekUpdate!", reward: "Active Code Reward" },
+      { code: "Rebalance2.0!", reward: "Active Code Reward" },
+      { code: "FistofHell!", reward: "Active Code Reward" },
+      { code: "FullRebalance!", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "VOLLEY100K", reward: "Spins" },
-      { code: "VOLLEYLAUNCH", reward: "Yen" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "dead-rails",
-    rank: 52,
-    title: "Dead Rails",
-    category: "Action",
-    popularity: "Trending Adventure",
-    howToRedeem: "Check the lobby or shop UI if code redemption is enabled.",
+    id: "anime-expeditions",
+    rank: 10,
+    title: "Anime Expeditions",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes menu in-game and enter the code.",
     activeCodes: [
-      { code: "RAILGIFT", reward: "Starter Bonds & Boost" }
+      { code: "sorryforrestarting", reward: "Active Code Reward" },
+      { code: "happyhalloween", reward: "Active Code Reward" },
+      { code: "levelzero", reward: "Active Code Reward" },
+      { code: "sevengardens", reward: "Active Code Reward" },
+      { code: "halloweenrestart", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "RAILS100K", reward: "Bonds" },
-      { code: "RAILSLAUNCH", reward: "Starter Cash" }
-    ]
+    expiredCodes: []
+  },
+  {
+    id: "universal-tower-defense",
+    rank: 11,
+    title: "Universal Tower Defense",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Codes in the lobby and redeem the code.",
+    activeCodes: [
+      { code: "WeLoveUTDZ!", reward: "Active Code Reward" },
+      { code: "DemonicCyborgEvolved", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "blox-fruits",
+    rank: 12,
+    title: "Blox Fruits",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click the blue Gift icon on the left side of the screen, enter the code, and click Redeem.",
+    activeCodes: [
+      { code: "SUB2GAMERROBOT_EXP1", reward: "Active Code Reward" },
+      { code: "SUB2GAMERROBOT_RESET1", reward: "Active Code Reward" },
+      { code: "Sub2UncleKizaru", reward: "Active Code Reward" },
+      { code: "EASTEREXP", reward: "Active Code Reward" },
+      { code: "Axiore", reward: "Active Code Reward" },
+      { code: "BIGNEWS", reward: "Active Code Reward" },
+      { code: "THEGREATACE", reward: "Active Code Reward" },
+      { code: "Starcodeheo", reward: "Active Code Reward" },
+      { code: "JCWK", reward: "Active Code Reward" },
+      { code: "kittgaming", reward: "Active Code Reward" },
+      { code: "Magicbus", reward: "Active Code Reward" },
+      { code: "Sub2Fer999", reward: "Active Code Reward" },
+      { code: "Sub2CaptainMaui", reward: "Active Code Reward" },
+      { code: "Sub2OfficialNoobie", reward: "Active Code Reward" },
+      { code: "StrawHatMaine", reward: "Active Code Reward" },
+      { code: "Sub2Daigrock", reward: "Active Code Reward" },
+      { code: "SUB2NOOBMASTER123", reward: "Active Code Reward" },
+      { code: "TantaiGaming", reward: "Active Code Reward" },
+      { code: "Bluxxy", reward: "Active Code Reward" },
+      { code: "FUDD10", reward: "Active Code Reward" },
+      { code: "CHANDLER", reward: "Active Code Reward" },
+      { code: "KITT_RESET", reward: "Active Code Reward" },
+      { code: "FUDD10_V2", reward: "Active Code Reward" },
+      { code: "Enyu_is_Pro", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "sailor-piece",
+    rank: 13,
+    title: "Sailor Piece",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes menu and enter the code to claim.",
+    activeCodes: [
+      { code: "RIMURUUPDATE", reward: "Active Code Reward" },
+      { code: "DEMONLORDUPDATE", reward: "Active Code Reward" },
+      { code: "LEGENDARYSUPERSAIYAN", reward: "Active Code Reward" },
+      { code: "PROMISECODEFROMDEVS", reward: "Active Code Reward" },
+      { code: "GEAR5UPDATE", reward: "Active Code Reward" },
+      { code: "LUFFYUPDATE", reward: "Active Code Reward" },
+      { code: "THANKYOUFORWAITING", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "fisch",
+    rank: 14,
+    title: "Fisch",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the top Menu button, scroll to Codes, enter the code, and press Enter.",
+    activeCodes: [
+      { code: "SaintNick", reward: "Active Code Reward" },
+      { code: "MerryFischmas3", reward: "Active Code Reward" },
+      { code: "scarlet", reward: "Active Code Reward" },
+      { code: "CARBON", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "rivals",
+    rank: 15,
+    title: "RIVALS",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Shop, go to Rewards, and enter the code at the bottom.",
+    activeCodes: [
+      { code: "BONUS", reward: "Active Code Reward" },
+      { code: "roblox_rtc", reward: "Active Code Reward" },
+      { code: "FREE209", reward: "Active Code Reward" },
+      { code: "FREE207", reward: "Active Code Reward" },
+      { code: "ELBILLUG", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "anime-final-quest",
+    rank: 16,
+    title: "Anime Final Quest",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "QOLQOLUPDATE", reward: "Active Code Reward" },
+      { code: "GOKU", reward: "Active Code Reward" },
+      { code: "QOLFEATURES", reward: "Active Code Reward" },
+      { code: "SORRYFORTHEDELAY", reward: "Active Code Reward" },
+      { code: "SHINYSHINY", reward: "Active Code Reward" },
+      { code: "HELLOHELLO", reward: "Active Code Reward" },
+      { code: "LORD", reward: "Active Code Reward" },
+      { code: "ASTO", reward: "Active Code Reward" },
+      { code: "REAWAKENUPDATECODE", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "sols-rng",
+    rank: 17,
+    title: "Sol's RNG",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes menu in-game and enter the code.",
+    activeCodes: [
+      { code: "AdominAbuse", reward: "Active Code Reward" },
+      { code: "AdosTAKEOVER", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "steal-an-anime-pack",
+    rank: 18,
+    title: "Steal an Anime Pack",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "CraftTime", reward: "Active Code Reward" },
+      { code: "DivinityGift", reward: "Active Code Reward" },
+      { code: "DugeonSummon", reward: "Active Code Reward" },
+      { code: "GemsPlease", reward: "Active Code Reward" },
+      { code: "GoodGrades", reward: "Active Code Reward" },
+      { code: "GoodTraits", reward: "Active Code Reward" },
+      { code: "RichAgain", reward: "Active Code Reward" },
+      { code: "SantaLuck", reward: "Active Code Reward" },
+      { code: "TripleSpeed", reward: "Active Code Reward" },
+      { code: "UPDATE5", reward: "Active Code Reward" },
+      { code: "GuildsWaves", reward: "Active Code Reward" },
+      { code: "SAAP80K", reward: "Active Code Reward" },
+      { code: "GuildsGrinder", reward: "Active Code Reward" },
+      { code: "ChristmasSoon", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "ragdoll-craft-sandbox",
+    rank: 19,
+    title: "Ragdoll Craft Sandbox",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes tab in-game and redeem.",
+    activeCodes: [
+      { code: "2KLIKES", reward: "Active Code Reward" },
+      { code: "2.5KLIKES", reward: "Active Code Reward" },
+      { code: "UPDATE6", reward: "Active Code Reward" },
+      { code: "UPDATE5", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "jujutsu-ragdoll",
+    rank: 20,
+    title: "Jujutsu Ragdoll",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "2MVISITS", reward: "Active Code Reward" },
+      { code: "CHRISTMAS", reward: "Active Code Reward" },
+      { code: "OLDERBROTHER", reward: "Active Code Reward" },
+      { code: "TENSHADOWS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "drink-the-ocean",
+    rank: 21,
+    title: "Drink the Ocean",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the side UI and enter the code.",
+    activeCodes: [
+      { code: "PETS", reward: "Active Code Reward" },
+      { code: "KINGDOM", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "the-forge",
+    rank: 22,
+    title: "The Forge",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the Codes box in-game and enter the code.",
+    activeCodes: [
+      { code: "34BBH65F", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "catch-dragons-to-defend",
+    rank: 23,
+    title: "Catch Dragons To Defend",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "Christmas", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
   },
   {
     id: "99-nights-in-the-forest",
-    rank: 53,
+    rank: 24,
     title: "99 Nights in the Forest",
     category: "Action",
-    popularity: "Trending Survival Game",
-    howToRedeem: "Check the lobby or shop menu for code redemption options.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the codes/rewards option if available and enter the code.",
     activeCodes: [
-      { code: "FORESTGIFT", reward: "Starter Gems & Supply" }
+      { code: "awardwinner_yay", reward: "Active Code Reward" },
+      { code: "afterparty", reward: "Active Code Reward" },
+      { code: "forestwakesup26", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "FOREST100K", reward: "Gems" },
-      { code: "FORESTLAUNCH", reward: "Supplies" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "dandys-world",
-    rank: 54,
-    title: "Dandy's World",
-    category: "Action",
-    popularity: "High Active Survival",
-    howToRedeem: "Check lobby notices or developer updates for code rewards.",
+    id: "jujutsu-shenanigans",
+    rank: 25,
+    title: "Jujutsu Shenanigans",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Enter the code in the rewards/codes menu if available.",
     activeCodes: [
-      { code: "DANDYGIFT", reward: "Ichor & Boost" }
+      { code: "A7D2L26RNEPG74A3Q", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "DANDY100K", reward: "Ichor" },
-      { code: "DANDYLAUNCH", reward: "Starter Ichor" }
-    ]
-  },
-  {
-    id: "forsaken",
-    rank: 55,
-    title: "Forsaken",
-    category: "Action",
-    popularity: "High Active Survival",
-    howToRedeem: "Open settings or lobby menu if developer codes are active.",
-    activeCodes: [
-      { code: "FORSAKENBOOST", reward: "Cash & Points" }
-    ],
-    expiredCodes: [
-      { code: "FORSAKEN100K", reward: "Cash" },
-      { code: "FORSAKENLAUNCH", reward: "Points" }
-    ]
+    expiredCodes: []
   },
   {
     id: "fish-it",
-    rank: 56,
-    title: "Fish It!",
+    rank: 26,
+    title: "Fish It",
     category: "Simulator",
-    popularity: "Trending Fishing Sim",
-    howToRedeem: "Open the menu or settings to check for a Codes box.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
     activeCodes: [
-      { code: "FISHITBOOST", reward: "Coins & Bait" }
+      { code: "ELEMENTAL26", reward: "Active Code Reward" },
+      { code: "MERDEKA", reward: "Active Code Reward" },
+      { code: "WORMHYPE", reward: "Active Code Reward" },
+      { code: "CONTRA", reward: "Active Code Reward" },
+      { code: "POTIONSSS", reward: "Active Code Reward" },
+      { code: "MUTATION2", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "FISHIT100K", reward: "Coins" },
-      { code: "FISHITLAUNCH", reward: "Bait" }
-    ]
-  },
-  {
-    id: "toilet-tower-defense",
-    rank: 57,
-    title: "Toilet Tower Defense",
-    category: "Simulator",
-    popularity: "High Active TD Players",
-    howToRedeem: "Use chat command or open the Codes menu.",
-    activeCodes: [
-      { code: "CoolScientist", reward: "100 Coins" }
-    ],
-    expiredCodes: [
-      { code: "CameraHQ", reward: "100 Coins" },
-      { code: "TTD2024", reward: "Coins & Crates" }
-    ]
-  },
-  {
-    id: "murder-mystery-2",
-    rank: 58,
-    title: "Murder Mystery 2",
-    category: "Action",
-    popularity: "Classic Top 10 Game",
-    howToRedeem: "Open Inventory on the left and enter the code in the bottom-right box.",
-    activeCodes: [
-      { code: "MM2GIFT", reward: "Season Reward" }
-    ],
-    expiredCodes: [
-      { code: "COMB4T2", reward: "Combat II Knife" },
-      { code: "PRISM", reward: "Prism Knife" }
-    ]
-  },
-  {
-    id: "jailbreak",
-    rank: 59,
-    title: "Jailbreak",
-    category: "Action",
-    popularity: "Classic Cops & Robbers",
-    howToRedeem: "Walk up to any ATM inside the game and enter the code.",
-    activeCodes: [
-      { code: "JBGIFT", reward: "Cash Reward" }
-    ],
-    expiredCodes: [
-      { code: "7years", reward: "12,000 Cash" },
-      { code: "5days", reward: "10,000 Cash" }
-    ]
+    expiredCodes: []
   },
   {
     id: "evade",
-    rank: 60,
+    rank: 27,
     title: "Evade",
     category: "Action",
-    popularity: "High Active Survival",
-    howToRedeem: "Check Shop/Codes if active during events.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open the code redemption box if available and submit.",
     activeCodes: [
-      { code: "EVADEGIFT", reward: "Tokens" }
+      { code: "apology", reward: "Active Code Reward" },
+      { code: "lunaryear", reward: "Active Code Reward" },
+      { code: "march1stincident", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "EVADE2023", reward: "Tokens" },
-      { code: "HALLOWEEN2023", reward: "Tokens & Cosmetics" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "pet-simulator-x",
-    rank: 61,
-    title: "Pet Simulator X",
-    category: "Simulator",
-    popularity: "Classic Pet Simulator",
-    howToRedeem: "Click the Exclusive Shop icon and scroll to the bottom for codes.",
-    activeCodes: [
-      { code: "PSXGIFT", reward: "Boosts & Diamonds" }
-    ],
-    expiredCodes: [
-      { code: "FOURMILLION", reward: "Triple Coins Boost" },
-      { code: "1M2M3M", reward: "Diamonds Boost" }
-    ]
-  },
-  {
-    id: "anime-champions-simulator",
-    rank: 62,
-    title: "Anime Champions Simulator",
+    id: "attack-on-titan-revolution",
+    rank: 28,
+    title: "Attack on Titan Revolution",
     category: "Anime",
-    popularity: "Anime Action Sim",
-    howToRedeem: "Click the Twitter bird icon on the left side of the screen.",
-    activeCodes: [
-      { code: "CHAMPBOOST", reward: "Diamonds & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "ACS2023", reward: "Diamonds" },
-      { code: "100KACS", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "anime-souls-simulator",
-    rank: 63,
-    title: "Anime Souls Simulator",
-    category: "Anime",
-    popularity: "Anime Boss Grinder",
-    howToRedeem: "Open Codes from the side menu and enter the code.",
-    activeCodes: [
-      { code: "SOULBOOST", reward: "Gems & Potions" }
-    ],
-    expiredCodes: [
-      { code: "SOULS100K", reward: "Gems" },
-      { code: "SOULSLAUNCH", reward: "Potions" }
-    ]
-  },
-  {
-    id: "anime-rising",
-    rank: 64,
-    title: "Anime Rising",
-    category: "Anime",
-    popularity: "Anime Action RPG",
-    howToRedeem: "Click the Codes button on the screen and redeem.",
-    activeCodes: [
-      { code: "RISINGGIFT", reward: "Gems & Spins" }
-    ],
-    expiredCodes: [
-      { code: "RISING100K", reward: "Gems" },
-      { code: "RISINGLAUNCH", reward: "Spins" }
-    ]
-  },
-  {
-    id: "anime-odyssey-simulator",
-    rank: 65,
-    title: "Anime Odyssey Simulator",
-    category: "Anime",
-    popularity: "Anime Adventure Sim",
-    howToRedeem: "Open Codes from the lobby HUD and submit.",
-    activeCodes: [
-      { code: "ODYSSEYBOOST", reward: "Gems & Luck Boost" }
-    ],
-    expiredCodes: [
-      { code: "ODYSSEY50K", reward: "Gems" },
-      { code: "ODYSSEYLAUNCH", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "anime-royale",
-    rank: 66,
-    title: "Anime Royale",
-    category: "Anime",
-    popularity: "Anime Tower Defense",
-    howToRedeem: "Click Codes on the right side of the lobby screen.",
-    activeCodes: [
-      { code: "ROYALEGIFT", reward: "Gems & Rerolls" }
-    ],
-    expiredCodes: [
-      { code: "ROYALE100K", reward: "Gems" },
-      { code: "ROYALELAUNCH", reward: "Rerolls" }
-    ]
-  },
-  {
-    id: "anime-rangers-x",
-    rank: 67,
-    title: "Anime Rangers X",
-    category: "Anime",
-    popularity: "Anime Strategy Game",
-    howToRedeem: "Open the Codes button on the side menu and enter the code.",
-    activeCodes: [
-      { code: "RANGERBOOST", reward: "Gems & Trait Rerolls" }
-    ],
-    expiredCodes: [
-      { code: "RANGERS100K", reward: "Gems" },
-      { code: "RANGERSLAUNCH", reward: "Rerolls" }
-    ]
-  },
-  {
-    id: "anime-reborn",
-    rank: 68,
-    title: "Anime Reborn",
-    category: "Anime",
-    popularity: "Anime Tower Defense",
-    howToRedeem: "Click Codes in the lobby area or side HUD.",
-    activeCodes: [
-      { code: "REBORNBOOST", reward: "Gems & Rerolls" }
-    ],
-    expiredCodes: [
-      { code: "REBORN100K", reward: "Gems" },
-      { code: "REBORNLAUNCH", reward: "Rerolls" }
-    ]
-  },
-  {
-    id: "anime-switch",
-    rank: 69,
-    title: "Anime Switch",
-    category: "Anime",
-    popularity: "Anime Combat Game",
+    popularity: "Top 100 Active Codes",
     howToRedeem: "Open Codes from the menu and enter the code.",
     activeCodes: [
-      { code: "SWITCHGIFT", reward: "Gems & Coins" }
+      { code: "TERRA70K", reward: "Active Code Reward" },
+      { code: "WZINS", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "SWITCH50K", reward: "Gems" },
-      { code: "SWITCHLAUNCH", reward: "Coins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-story",
+    id: "driving-empire",
+    rank: 29,
+    title: "Driving Empire",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Settings/Codes and enter the code.",
+    activeCodes: [
+      { code: "Spoiler", reward: "Active Code Reward" },
+      { code: "DEMA", reward: "Active Code Reward" },
+      { code: "RAMBO", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "king-legacy",
+    rank: 30,
+    title: "King Legacy",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Menu at top-left, go to Settings, and enter the code.",
+    activeCodes: [
+      { code: "4BVISITS", reward: "Active Code Reward" },
+      { code: "MOBILEFIXED", reward: "Active Code Reward" },
+      { code: "HALLOWEENRESET", reward: "Active Code Reward" },
+      { code: "PITYSYSTEM", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "squid-game-x",
+    rank: 31,
+    title: "Squid Game X",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "FRONTMAN", reward: "Active Code Reward" },
+      { code: "REVAMP", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "blade-ball",
+    rank: 32,
+    title: "Blade Ball",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Extra at the top-left, choose Codes, and enter the code.",
+    activeCodes: [
+      { code: "RAMADAN", reward: "Active Code Reward" },
+      { code: "4BVISITS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "doors",
+    rank: 33,
+    title: "DOORS",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Shop in the elevator/lobby and enter the code.",
+    activeCodes: [
+      { code: "PROTOCOL", reward: "Active Code Reward" },
+      { code: "PATHSWAP", reward: "Active Code Reward" },
+      { code: "REPRESSED", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "emergency-hamburg",
+    rank: 34,
+    title: "Emergency Hamburg",
+    category: "Social",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Menu/Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "HAMBURG2026", reward: "Active Code Reward" },
+      { code: "EMERGENCY", reward: "Active Code Reward" },
+      { code: "JULY4TH", reward: "Active Code Reward" },
+      { code: "RESPONDER", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "tower-defense-simulator",
+    rank: 35,
+    title: "Tower Defense Simulator",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Codes in the lobby and enter the code.",
+    activeCodes: [
+      { code: "1MILCOMMUNITY", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "practical-basketball",
+    rank: 36,
+    title: "Practical Basketball",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "100KCCUPLS", reward: "Active Code Reward" },
+      { code: "100KLIKES", reward: "Active Code Reward" },
+      { code: "500KMEMBERS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "cameraman-tower-defense",
+    rank: 37,
+    title: "Cameraman Tower Defense",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "Vampire", reward: "Active Code Reward" },
+      { code: "UTTVM", reward: "Active Code Reward" },
+      { code: "PathOfHonor", reward: "Active Code Reward" },
+      { code: "UTCM", reward: "Active Code Reward" },
+      { code: "Battlepass", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "operation-z-day",
+    rank: 38,
+    title: "Operation Z-Day",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "PREXMAS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "stack-a-butter-squishy",
+    rank: 39,
+    title: "Stack A Butter Squishy",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "SQUISHY", reward: "Active Code Reward" },
+      { code: "BUTTER", reward: "Active Code Reward" },
+      { code: "STACK", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "1-venom-evolution",
+    rank: 40,
+    title: "+1 Venom Evolution",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the side UI and redeem.",
+    activeCodes: [
+      { code: "VOIDKING", reward: "Active Code Reward" },
+      { code: "HAPPY100K", reward: "Active Code Reward" },
+      { code: "ALTAREGO", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "wanted",
+    rank: 41,
+    title: "Wanted",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "FRAG", reward: "Active Code Reward" },
+      { code: "BOOM", reward: "Active Code Reward" },
+      { code: "DEVV", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "blockspin",
+    rank: 42,
+    title: "BlockSpin",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "K27601", reward: "Active Code Reward" },
+      { code: "OI1ZAD", reward: "Active Code Reward" },
+      { code: "1NB049", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "knife-duels",
+    rank: 43,
+    title: "KNIFE DUELS",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "LOADING", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "toilet-masters-tower-defense",
+    rank: 44,
+    title: "Toilet Masters Tower Defense",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "UPDATE7", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "climb-keyboard-dumpling-tower-cute-squishy-asmr",
+    rank: 45,
+    title: "Climb Keyboard Dumpling Tower Cute Squishy ASMR",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "RELEASE", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "killstreak",
+    rank: 46,
+    title: "KILLSTREAK",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "Release", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "ride-storm",
+    rank: 47,
+    title: "Ride Storm",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "95KLIKES", reward: "Active Code Reward" },
+      { code: "90KLIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "gym-star-simulator",
+    rank: 48,
+    title: "Gym Star Simulator",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Codes on the side UI and enter the code.",
+    activeCodes: [
+      { code: "GYMXMAS", reward: "Active Code Reward" },
+      { code: "SPACEFORCE", reward: "Active Code Reward" },
+      { code: "500M", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "hyper-goal",
+    rank: 49,
+    title: "Hyper Goal",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the lobby menu and redeem.",
+    activeCodes: [
+      { code: "GOALBOMB", reward: "Active Code Reward" },
+      { code: "KICKOFF", reward: "Active Code Reward" },
+      { code: "RELEASE", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "war-tycoon",
+    rank: 50,
+    title: "War Tycoon",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click the Codes/Bird icon and enter the code.",
+    activeCodes: [
+      { code: "Boom", reward: "Active Code Reward" },
+      { code: "Wiki200K", reward: "Active Code Reward" },
+      { code: "Socks", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "survive-the-apocalypse",
+    rank: 51,
+    title: "Survive the Apocalypse",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "spookyseason", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "throw-a-friend-for-monsters",
+    rank: 52,
+    title: "Throw a Friend for Monsters",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "15KLIKES", reward: "Active Code Reward" },
+      { code: "500KFAVS", reward: "Active Code Reward" },
+      { code: "10MVISITS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "build-a-racetrack",
+    rank: 53,
+    title: "Build A Racetrack",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "RELEASE", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "sniper-arena",
+    rank: 54,
+    title: "Sniper Arena",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "FREELIKE6", reward: "Active Code Reward" },
+      { code: "freecase", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "mini-war",
+    rank: 55,
+    title: "Mini War",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "TRADING", reward: "Active Code Reward" },
+      { code: "GENERALS", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "bubble-gum-simulator-infinity",
+    rank: 56,
+    title: "Bubble Gum Simulator INFINITY",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the side UI and submit.",
+    activeCodes: [
+      { code: "hell", reward: "Active Code Reward" },
+      { code: "heaven", reward: "Active Code Reward" },
+      { code: "circus", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "murder-duels",
+    rank: 57,
+    title: "Murder Duels",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "290KLIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "street-soccer-pro",
+    rank: 58,
+    title: "Street Soccer Pro",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "updateyay", reward: "Active Code Reward" },
+      { code: "14KLIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "simple-drift",
+    rank: 59,
+    title: "Simple Drift",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "WINTER", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "murder-mystery-duels",
+    rank: 60,
+    title: "Murder Mystery DUELS",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "BLU", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "anime-dimensions",
+    rank: 61,
+    title: "Anime Dimensions",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "CHRISTMASPART1", reward: "Active Code Reward" },
+      { code: "N2C2U2T", reward: "Active Code Reward" },
+      { code: "HALLOWEEN2026", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "restaurant-tycoon-3",
+    rank: 62,
+    title: "Restaurant Tycoon 3",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Settings/Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "dineanddash", reward: "Active Code Reward" },
+      { code: "star2", reward: "Active Code Reward" },
+      { code: "light26", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "do-not-stop",
+    rank: 63,
+    title: "Do Not Stop.",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "LASTSTOP", reward: "Active Code Reward" },
+      { code: "DONOTSTOP", reward: "Active Code Reward" },
+      { code: "ROUTE1610", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "my-anime-mine",
+    rank: 64,
+    title: "My Anime Mine",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "TIDEWRECK", reward: "Active Code Reward" },
+      { code: "ACES", reward: "Active Code Reward" },
+      { code: "AZURE", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "dragon-arena",
+    rank: 65,
+    title: "Dragon Arena",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "Christmas", reward: "Active Code Reward" },
+      { code: "HarvestHunt", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "project-slayers-2",
+    rank: 66,
+    title: "Project Slayers 2",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Menu/Codes and enter the code.",
+    activeCodes: [
+      { code: "PreUpdateRaceReset", reward: "Active Code Reward" },
+      { code: "PreUpdateStatpointreset", reward: "Active Code Reward" },
+      { code: "PreUpdateBreathingreset", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "sell-fries",
+    rank: 67,
+    title: "Sell Fries",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "PutTheFriesInTheBag", reward: "Active Code Reward" },
+      { code: "Chapter2", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "crazy-8-ball",
+    rank: 68,
+    title: "CRAZY 8 Ball",
+    category: "Social",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "200KLIKES", reward: "Active Code Reward" },
+      { code: "180KLIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "rush",
+    rank: 69,
+    title: "RUSH",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "WINTER", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "spike-evolved",
     rank: 70,
-    title: "Anime Story",
-    category: "Anime",
-    popularity: "Anime Action RPG",
-    howToRedeem: "Click Codes on the side menu and submit.",
+    title: "Spike Evolved",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
     activeCodes: [
-      { code: "STORYBOOST", reward: "Gems & Spins" }
+      { code: "SOLARCORE", reward: "Active Code Reward" },
+      { code: "15KLIKES", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "STORY100K", reward: "Gems" },
-      { code: "STORYLAUNCH", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-punching-simulator",
+    id: "1-samurai-adventure",
     rank: 71,
-    title: "Anime Punching Simulator",
+    title: "+1 Samurai Adventure",
     category: "Simulator",
-    popularity: "Anime Strength Sim",
-    howToRedeem: "Click Codes on the side HUD and enter the code.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the side UI and enter the code.",
     activeCodes: [
-      { code: "PUNCHBOOST", reward: "Wins & Strength Boost" }
+      { code: "THUESDAY", reward: "Active Code Reward" },
+      { code: "WMIRTHEGOAT", reward: "Active Code Reward" },
+      { code: "WEAREBACK", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "PUNCH100K", reward: "Wins" },
-      { code: "PUNCHLAUNCH", reward: "Boosts" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-clicker-fight",
+    id: "survive-the-killer",
     rank: 72,
-    title: "Anime Clicker Fight",
-    category: "Simulator",
-    popularity: "Anime Clicker Sim",
-    howToRedeem: "Open Codes from the left side menu.",
+    title: "Survive the Killer",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
     activeCodes: [
-      { code: "CLICKFIGHT", reward: "Wins & Luck Boost" }
+      { code: "MINING", reward: "Active Code Reward" },
+      { code: "vote1m", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "ACF100K", reward: "Wins" },
-      { code: "ACFLAUNCH", reward: "Boosts" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-artifacts",
+    id: "night-with-opah",
     rank: 73,
-    title: "Anime Artifacts",
-    category: "Anime",
-    popularity: "Anime Loot RPG",
-    howToRedeem: "Click Codes on the screen and redeem.",
+    title: "NIGHT WITH OPAH",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
     activeCodes: [
-      { code: "ARTIFACTBOOST", reward: "Gems & Boosts" }
+      { code: "UPD_2", reward: "Active Code Reward" },
+      { code: "SORRYITSNOTOURFAULT", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "ARTIFACT50K", reward: "Gems" },
-      { code: "ARTIFACTLAUNCH", reward: "Boosts" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-energy-clash",
+    id: "taxi-boss",
     rank: 74,
-    title: "Anime Energy Clash",
-    category: "Anime",
-    popularity: "Anime Arena Game",
-    howToRedeem: "Open the Codes menu and enter the code.",
+    title: "Taxi Boss",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
     activeCodes: [
-      { code: "CLASHGIFT", reward: "Coins & Boosts" }
+      { code: "PRO", reward: "Active Code Reward" },
+      { code: "test", reward: "Active Code Reward" },
+      { code: "HIGHWAY", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "CLASH50K", reward: "Coins" },
-      { code: "CLASHLAUNCH", reward: "Boosts" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "anime-dungeon-fighters",
+    id: "build-a-plane",
     rank: 75,
-    title: "Anime Dungeon Fighters",
-    category: "Anime",
-    popularity: "Anime Dungeon RPG",
-    howToRedeem: "Click Codes in the lobby or menu.",
-    activeCodes: [
-      { code: "DUNGEONGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "ADF100K", reward: "Gems" },
-      { code: "ADFLAUNCH", reward: "Coins" }
-    ]
-  },
-  {
-    id: "fisching-simulator",
-    rank: 76,
-    title: "Fisching Simulator",
+    title: "Build A Plane",
     category: "Simulator",
-    popularity: "Fishing Adventure Sim",
-    howToRedeem: "Open menu/codes if available and enter the code.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
     activeCodes: [
-      { code: "FISCHINGGIFT", reward: "Cash & Bait" }
+      { code: "soulfire", reward: "Active Code Reward" },
+      { code: "pumpkinking", reward: "Active Code Reward" },
+      { code: "halloween", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "FISCHING100K", reward: "Cash" },
-      { code: "FISCHINGLAUNCH", reward: "Bait" }
-    ]
-  },
-  {
-    id: "fishing-simulator",
-    rank: 77,
-    title: "Fishing Simulator",
-    category: "Simulator",
-    popularity: "Classic Fishing Sim",
-    howToRedeem: "Click Settings or Codes on the side HUD.",
-    activeCodes: [
-      { code: "FISHINGGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "FISH2023", reward: "Coins" },
-      { code: "100KFISH", reward: "Gems" }
-    ]
-  },
-  {
-    id: "blade-legacy",
-    rank: 78,
-    title: "Blade Legacy",
-    category: "Action",
-    popularity: "Sword Action Game",
-    howToRedeem: "Open Codes from the side menu.",
-    activeCodes: [
-      { code: "BLADEGIFT", reward: "Coins & Spins" }
-    ],
-    expiredCodes: [
-      { code: "BLADE50K", reward: "Coins" },
-      { code: "BLADELAUNCH", reward: "Spins" }
-    ]
-  },
-  {
-    id: "swordburst-3",
-    rank: 79,
-    title: "Swordburst 3",
-    category: "Action",
-    popularity: "Action RPG Dungeon",
-    howToRedeem: "Open Settings/Codes on the screen and enter the code.",
-    activeCodes: [
-      { code: "SB3GIFT", reward: "Vel & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "SB3RELEASE", reward: "Vel" },
-      { code: "100KSB3", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "saber-simulator",
-    rank: 80,
-    title: "Saber Simulator",
-    category: "Simulator",
-    popularity: "Classic Saber Sim",
-    howToRedeem: "Click the Twitter bird icon on the left side.",
-    activeCodes: [
-      { code: "SABERGIFT", reward: "Crowns & Strength" }
-    ],
-    expiredCodes: [
-      { code: "SABER2023", reward: "Crowns" },
-      { code: "100MSABER", reward: "Strength" }
-    ]
-  },
-  {
-    id: "mining-simulator",
-    rank: 81,
-    title: "Mining Simulator",
-    category: "Simulator",
-    popularity: "Classic Mining Sim",
-    howToRedeem: "Click the Twitter bird icon on the left side.",
-    activeCodes: [
-      { code: "MINEGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "MINE2023", reward: "Coins" },
-      { code: "50MMINE", reward: "Gems" }
-    ]
-  },
-  {
-    id: "pet-swarm-simulator",
-    rank: 82,
-    title: "Pet Swarm Simulator",
-    category: "Simulator",
-    popularity: "Swarm Pet Sim",
-    howToRedeem: "Click the Twitter bird icon on the left side.",
-    activeCodes: [
-      { code: "SWARMGIFT", reward: "Gems & Boosts" }
-    ],
-    expiredCodes: [
-      { code: "SWARM2023", reward: "Gems" },
-      { code: "SWARMLAUNCH", reward: "Boosts" }
-    ]
-  },
-  {
-    id: "magnet-simulator-2",
-    rank: 83,
-    title: "Magnet Simulator 2",
-    category: "Simulator",
-    popularity: "Magnet Collection Sim",
-    howToRedeem: "Click the Codes icon on the left side.",
-    activeCodes: [
-      { code: "MAGNETGIFT", reward: "Gems & Coins" }
-    ],
-    expiredCodes: [
-      { code: "MAGNET2023", reward: "Coins" },
-      { code: "MAGNETLAUNCH", reward: "Gems" }
-    ]
-  },
-  {
-    id: "weight-lifting-simulator-3",
-    rank: 84,
-    title: "Weight Lifting Simulator 3",
-    category: "Simulator",
-    popularity: "Classic Gym Sim",
-    howToRedeem: "Open Codes from the side menu.",
-    activeCodes: [
-      { code: "LIFTGIFT", reward: "Strength Boost" }
-    ],
-    expiredCodes: [
-      { code: "LIFT2023", reward: "Boost" },
-      { code: "LIFT100K", reward: "Strength" }
-    ]
-  },
-  {
-    id: "speed-run-4",
-    rank: 85,
-    title: "Speed Run 4",
-    category: "Action",
-    popularity: "Classic Obby Runner",
-    howToRedeem: "Check shop/codes if enabled during events.",
-    activeCodes: [
-      { code: "SPEEDGIFT", reward: "Trails & Boost" }
-    ],
-    expiredCodes: [
-      { code: "SPEED2023", reward: "Trails" },
-      { code: "100MSPEED", reward: "Boost" }
-    ]
-  },
-  {
-    id: "tower-of-hell",
-    rank: 86,
-    title: "Tower of Hell",
-    category: "Action",
-    popularity: "Classic Hard Obby",
-    howToRedeem: "Uses private server commands rather than standard public promo codes.",
-    activeCodes: [],
-    expiredCodes: [
-      { code: "TOH2023", reward: "Event Halo" }
-    ]
-  },
-  {
-    id: "super-golf",
-    rank: 87,
-    title: "Super Golf!",
-    category: "Social",
-    popularity: "Multiplayer Golf Game",
-    howToRedeem: "Open Codes from the main menu and enter the code.",
-    activeCodes: [
-      { code: "GOLFGIFT", reward: "Coins & Cosmetics" }
-    ],
-    expiredCodes: [
-      { code: "GOLF2023", reward: "Coins" },
-      { code: "GOLF100K", reward: "Cosmetics" }
-    ]
-  },
-  {
-    id: "robeats",
-    rank: 88,
-    title: "RoBeats",
-    category: "Social",
-    popularity: "Rhythm Music Game",
-    howToRedeem: "Click Codes on the main menu and submit.",
-    activeCodes: [
-      { code: "BEATGIFT", reward: "Gems & Notes" }
-    ],
-    expiredCodes: [
-      { code: "BEAT2023", reward: "Gems" },
-      { code: "100MBEAT", reward: "Notes" }
-    ]
-  },
-  {
-    id: "funky-friday",
-    rank: 89,
-    title: "Funky Friday",
-    category: "Social",
-    popularity: "Popular Rhythm Battle",
-    howToRedeem: "Click the Twitter bird icon at the top of the screen.",
-    activeCodes: [
-      { code: "FUNKYGIFT", reward: "Points & Animations" }
-    ],
-    expiredCodes: [
-      { code: "FUNKY2023", reward: "Points" },
-      { code: "1BVISITS", reward: "Animations" }
-    ]
-  },
-  {
-    id: "a-dusty-trip",
-    rank: 90,
-    title: "A Dusty Trip",
-    category: "Action",
-    popularity: "Road Trip Survival",
-    howToRedeem: "Open Settings/Codes in the lobby if codes are active.",
-    activeCodes: [
-      { code: "DUSTYGIFT", reward: "Starter Cash & Item" }
-    ],
-    expiredCodes: [
-      { code: "DUSTY100K", reward: "Cash" },
-      { code: "DUSTYLAUNCH", reward: "Starter Cash" }
-    ]
-  },
-  {
-    id: "the-mimic",
-    rank: 91,
-    title: "The Mimic",
-    category: "Action",
-    popularity: "Story Horror Game",
-    howToRedeem: "Check lobby/codes if developer codes are active.",
-    activeCodes: [
-      { code: "MIMICGIFT", reward: "Lantern & Boost" }
-    ],
-    expiredCodes: [
-      { code: "MIMIC2023", reward: "Lantern" },
-      { code: "MIMIC100M", reward: "Boost" }
-    ]
-  },
-  {
-    id: "piggy-book-2",
-    rank: 92,
-    title: "Piggy: Book 2",
-    category: "Action",
-    popularity: "Story Survival Game",
-    howToRedeem: "No standard reward promo code menu.",
-    activeCodes: [],
-    expiredCodes: [
-      { code: "PIGGY2023", reward: "Skin Reward" }
-    ]
-  },
-  {
-    id: "flee-the-facility",
-    rank: 93,
-    title: "Flee the Facility",
-    category: "Action",
-    popularity: "Hide & Seek Survival",
-    howToRedeem: "No standard reward promo code menu.",
-    activeCodes: [],
-    expiredCodes: [
-      { code: "FTF2023", reward: "Credits" }
-    ]
+    expiredCodes: []
   },
   {
     id: "death-ball",
-    rank: 94,
+    rank: 76,
     title: "Death Ball",
     category: "Action",
-    popularity: "Fast Ball Arena",
-    howToRedeem: "Click Codes on the side HUD and enter the code.",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Click Codes on the side UI and enter the code.",
     activeCodes: [
-      { code: "BALLGIFT", reward: "Gems & Spins" }
+      { code: "LUCIA", reward: "Active Code Reward" },
+      { code: "AAINCOMING", reward: "Active Code Reward" },
+      { code: "PLUSHIE", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "BALL100K", reward: "Gems" },
-      { code: "BALLLAUNCH", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "ballista",
-    rank: 95,
-    title: "Ballista",
+    id: "tr-legacy",
+    rank: 77,
+    title: "TR Legacy",
     category: "Action",
-    popularity: "Competitive Ball Game",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "NOWAY115K", reward: "Active Code Reward" },
+      { code: "WHATANUMBER5POINT5M", reward: "Active Code Reward" },
+      { code: "LOOKATTHAT55M", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "dont-get-tagged",
+    rank: 78,
+    title: "DON'T GET TAGGED",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "1000LIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "my-kpop-shop",
+    rank: 79,
+    title: "My KPOP Shop",
+    category: "Social",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "KPOPSHOP", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "blue-lock-farm",
+    rank: 80,
+    title: "Blue Lock Farm",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
     howToRedeem: "Open Codes from the menu and submit.",
     activeCodes: [
-      { code: "BALLISTAGIFT", reward: "Coins & Spins" }
+      { code: "COMMUNITY", reward: "Active Code Reward" },
+      { code: "WEATHER", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "BALLISTA50K", reward: "Coins" },
-      { code: "BALLISTALAUNCH", reward: "Spins" }
-    ]
+    expiredCodes: []
   },
   {
-    id: "combat-warriors",
+    id: "heavyweight-fishing",
+    rank: 81,
+    title: "Heavyweight Fishing",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "Riku", reward: "Active Code Reward" },
+      { code: "SON", reward: "Active Code Reward" },
+      { code: "Welcome", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "ball-vs-ball",
+    rank: 82,
+    title: "Ball VS Ball",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "UPD1", reward: "Active Code Reward" },
+      { code: "UPD2", reward: "Active Code Reward" },
+      { code: "UPD3", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "merge-a-nuke",
+    rank: 83,
+    title: "Merge a Nuke",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "DELAY", reward: "Active Code Reward" },
+      { code: "BOOM", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "rebirth-champions-ultimate",
+    rank: 84,
+    title: "Rebirth Champions: Ultimate",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "cave", reward: "Active Code Reward" },
+      { code: "volcano", reward: "Active Code Reward" },
+      { code: "heaven", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "anime-card-clash",
+    rank: 85,
+    title: "Anime Card Clash",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "HALLOWEENMOON2", reward: "Active Code Reward" },
+      { code: "HALLOWEEN5P2", reward: "Active Code Reward" },
+      { code: "HALLOWEEN4P2", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "jailbreak",
+    rank: 86,
+    title: "Jailbreak",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Walk up to an ATM in-game and enter the code.",
+    activeCodes: [
+      { code: "8billion", reward: "Active Code Reward" },
+      { code: "9live2026", reward: "Active Code Reward" },
+      { code: "apr26", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "dragon-adventures",
+    rank: 87,
+    title: "Dragon Adventures",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "SeasonXP3", reward: "Active Code Reward" },
+      { code: "AESubRealm", reward: "Active Code Reward" },
+      { code: "Fluffy", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "roll-knights-to-fight",
+    rank: 88,
+    title: "Roll Knights to Fight",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
+    activeCodes: [
+      { code: "RELEASE", reward: "Active Code Reward" },
+      { code: "UPDATE1", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "1-keyboard-tube-slide",
+    rank: 89,
+    title: "+1 Keyboard Tube Slide",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "7000Likes", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "criminality",
+    rank: 90,
+    title: "Criminality",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "HALLOWS26", reward: "Active Code Reward" },
+      { code: "V3WHEN", reward: "Active Code Reward" },
+      { code: "SORRY4WAIT", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "tower-heroes",
+    rank: 91,
+    title: "Tower Heroes",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the lobby menu and submit.",
+    activeCodes: [
+      { code: "PixelBit", reward: "Active Code Reward" },
+      { code: "CubeCavern", reward: "Active Code Reward" },
+      { code: "HEROESXBOX", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "pet-store-tycoon",
+    rank: 92,
+    title: "Pet Store Tycoon",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "FLUTTER", reward: "Active Code Reward" },
+      { code: "TREAT", reward: "Active Code Reward" },
+      { code: "MOOO", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "superhero-universe",
+    rank: 93,
+    title: "Superhero Universe",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "1.5RELEASED", reward: "Active Code Reward" },
+      { code: "XmanZ", reward: "Active Code Reward" },
+      { code: "maGnetMaN", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "stay-alive",
+    rank: 94,
+    title: "STAY ALIVE",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and submit.",
+    activeCodes: [
+      { code: "500K", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "dummy-counter-your-friends",
+    rank: 95,
+    title: "DUMMY COUNTER YOUR FRIENDS",
+    category: "Action",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and enter the code.",
+    activeCodes: [
+      { code: "NOBLOOD", reward: "Active Code Reward" },
+      { code: "BESTDEV", reward: "Active Code Reward" },
+      { code: "HATCH", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "anomaly-cafe",
     rank: 96,
-    title: "Combat Warriors",
-    category: "Action",
-    popularity: "Melee Combat Arena",
-    howToRedeem: "Click the Twitter bird icon or Codes button on the menu.",
-    activeCodes: [
-      { code: "COMBATGIFT", reward: "Credits & Aether" }
-    ],
-    expiredCodes: [
-      { code: "COMBAT2023", reward: "Credits" },
-      { code: "1BCOMBAT", reward: "Aether" }
-    ]
-  },
-  {
-    id: "hood-modded",
-    rank: 97,
-    title: "Hood Modded",
-    category: "Action",
-    popularity: "Street Combat Game",
-    howToRedeem: "Open Settings/Codes if enabled by developers.",
-    activeCodes: [
-      { code: "MODDEDGIFT", reward: "In-game Cash" }
-    ],
-    expiredCodes: [
-      { code: "MODDED2023", reward: "Cash" },
-      { code: "MODDED100K", reward: "Cash" }
-    ]
-  },
-  {
-    id: "da-hood",
-    rank: 98,
-    title: "Da Hood",
-    category: "Action",
-    popularity: "Popular Street Game",
-    howToRedeem: "Check developer announcements for occasional event codes.",
-    activeCodes: [
-      { code: "DAHOODGIFT", reward: "In-game Cash" }
-    ],
-    expiredCodes: [
-      { code: "DAHOOD2023", reward: "Cash" },
-      { code: "1BDAHOOD", reward: "Cash" }
-    ]
-  },
-  {
-    id: "berry-avenue",
-    rank: 99,
-    title: "Berry Avenue",
+    title: "Anomaly Cafe",
     category: "Social",
-    popularity: "Popular Roleplay Game",
-    howToRedeem: "Uses catalog item IDs rather than reward promo codes.",
-    activeCodes: [],
-    expiredCodes: [
-      { code: "BERRY2023", reward: "Roleplay Item" }
-    ]
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and redeem.",
+    activeCodes: [
+      { code: "BLU", reward: "Active Code Reward" },
+      { code: "MEL", reward: "Active Code Reward" },
+      { code: "PLUTO", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
   },
   {
-    id: "car-dealership-tycoon",
-    rank: 100,
-    title: "Car Dealership Tycoon",
-    category: "Action",
-    popularity: "Popular Car Tycoon",
-    howToRedeem: "Click the Gear icon or Codes button on the screen and enter the code.",
+    id: "random-tower-defense",
+    rank: 97,
+    title: "Random Tower Defense",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and submit.",
     activeCodes: [
-      { code: "CARGIFT", reward: "Cash & Boosts" }
+      { code: "300CCU", reward: "Active Code Reward" },
+      { code: "100KVISITS", reward: "Active Code Reward" },
+      { code: "2500MEMBERS", reward: "Active Code Reward" }
     ],
-    expiredCodes: [
-      { code: "CDT2023", reward: "Cash" },
-      { code: "1BCDT", reward: "Boosts" }
-    ]
+    expiredCodes: []
+  },
+  {
+    id: "evomon",
+    rank: 98,
+    title: "Evomon",
+    category: "Anime",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "EVOS4LIVE", reward: "Active Code Reward" },
+      { code: "EVOS3MIDUPDATE", reward: "Active Code Reward" },
+      { code: "EVOMONSEASON3", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "flight-world",
+    rank: 99,
+    title: "Flight World",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes from the menu and redeem.",
+    activeCodes: [
+      { code: "350KLIKES", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
+  },
+  {
+    id: "pet-store-tycoon-bonus",
+    rank: 100,
+    title: "Pet Store Tycoon (Bonus)",
+    category: "Simulator",
+    popularity: "Top 100 Active Codes",
+    howToRedeem: "Open Codes in-game and enter the code.",
+    activeCodes: [
+      { code: "FLUTTER", reward: "Active Code Reward" },
+      { code: "TREAT", reward: "Active Code Reward" },
+      { code: "MOOO", reward: "Active Code Reward" }
+    ],
+    expiredCodes: []
   }
 ];
