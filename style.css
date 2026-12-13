@@ -6,21 +6,21 @@
 
 body {
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-  background: #0f172a;
+  background: #0b1120;
   color: #f8fafc;
   line-height: 1.5;
 }
 
 .container {
-  max-width: 1120px;
+  max-width: 1140px;
   margin: 0 auto;
   padding: 0 16px;
 }
 
 .site-header {
-  background: #111827;
-  border-bottom: 1px solid #1f2937;
-  padding: 16px 0;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+  padding: 14px 0;
   position: sticky;
   top: 0;
   z-index: 20;
@@ -41,17 +41,22 @@ body {
 }
 
 .brand-badge {
-  background: #2563eb;
+  background: linear-gradient(135deg, #2563eb, #16a34a);
   color: #fff;
   font-size: 12px;
-  font-weight: 700;
-  padding: 4px 10px;
+  font-weight: 800;
+  padding: 5px 10px;
   border-radius: 999px;
 }
 
 .brand h1 {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
+}
+
+.brand-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
 }
 
 .stats-bar {
@@ -63,10 +68,10 @@ body {
 .stat-pill {
   background: #1e293b;
   border: 1px solid #334155;
-  padding: 5px 12px;
+  padding: 5px 11px;
   border-radius: 999px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .active-pill {
@@ -74,19 +79,67 @@ body {
   color: #86efac;
 }
 
+.update-pill {
+  border-color: #3b82f6;
+  color: #93c5fd;
+}
+
 .main-content {
-  padding: 24px 0 48px;
+  padding: 20px 0 40px;
+}
+
+.hero-strip {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(22, 163, 74, 0.12));
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hero-strip h2 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.hero-strip p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.quick-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.quick-chip {
+  background: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.quick-chip:hover {
+  border-color: #60a5fa;
+  color: #fff;
 }
 
 .controls-panel {
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: #111827;
+  border: 1px solid #1f2937;
   border-radius: 14px;
   padding: 16px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .search-row {
@@ -96,12 +149,12 @@ body {
 
 .search-input {
   flex: 1;
-  background: #0f172a;
-  border: 1px solid #475569;
+  background: #0b1120;
+  border: 1px solid #334155;
   color: #fff;
   padding: 11px 14px;
   border-radius: 10px;
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .search-input:focus {
@@ -116,13 +169,13 @@ body {
 }
 
 .filter-btn {
-  background: #0f172a;
+  background: #0b1120;
   color: #cbd5e1;
   border: 1px solid #334155;
   padding: 7px 13px;
   border-radius: 999px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
   cursor: pointer;
 }
 
@@ -147,29 +200,29 @@ body {
 
 #resultsCount {
   color: #94a3b8;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
   gap: 14px;
 }
 
 .game-card {
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: #111827;
+  border: 1px solid #1f2937;
   border-radius: 14px;
-  padding: 16px;
+  padding: 15px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 9px;
   transition: transform 0.15s ease, border-color 0.15s ease;
 }
 
 .game-card:hover {
   transform: translateY(-2px);
-  border-color: #60a5fa;
+  border-color: #3b82f6;
 }
 
 .card-top {
@@ -179,36 +232,37 @@ body {
 }
 
 .rank-badge {
-  background: #0f172a;
+  background: #0b1120;
   color: #93c5fd;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 12px;
   padding: 3px 9px;
   border-radius: 8px;
+  border: 1px solid #1e293b;
 }
 
 .category-tag {
-  background: rgba(59, 130, 246, 0.15);
+  background: rgba(59, 130, 246, 0.14);
   color: #93c5fd;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   padding: 3px 9px;
   border-radius: 8px;
 }
 
 .game-title {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
 }
 
 .game-sub {
   color: #94a3b8;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .card-counts {
   display: flex;
-  gap: 8px;
+  gap: 10px;
   font-size: 12px;
   font-weight: 700;
 }
@@ -225,7 +279,7 @@ body {
   border: none;
   border-radius: 10px;
   padding: 10px 14px;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -242,13 +296,14 @@ body {
 
 .btn-secondary,
 .btn-ghost {
-  background: #334155;
+  background: #1e293b;
   color: #f8fafc;
+  border: 1px solid #334155;
 }
 
 .detail-card {
-  background: #1e293b;
-  border: 1px solid #334155;
+  background: #111827;
+  border: 1px solid #1f2937;
   border-radius: 16px;
   padding: 20px;
 }
@@ -259,9 +314,24 @@ body {
   margin-bottom: 10px;
 }
 
+.detail-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-copy-all {
+  background: #2563eb;
+  color: #fff;
+  padding: 8px 14px;
+}
+
 .how-to-redeem {
   color: #cbd5e1;
-  background: #0f172a;
+  background: #0b1120;
+  border: 1px solid #1e293b;
   padding: 12px;
   border-radius: 10px;
   margin: 14px 0 20px;
@@ -273,7 +343,7 @@ body {
 }
 
 .section-heading {
-  font-size: 16px;
+  font-size: 15px;
   margin-bottom: 10px;
 }
 
@@ -296,8 +366,8 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  background: #0f172a;
-  border: 1px solid #334155;
+  background: #0b1120;
+  border: 1px solid #1e293b;
   padding: 10px 14px;
   border-radius: 10px;
 }
@@ -310,7 +380,7 @@ body {
 
 .code-text {
   font-family: monospace;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
   color: #fff;
 }
@@ -329,11 +399,11 @@ body {
   background: #16a34a;
   color: #fff;
   padding: 7px 14px;
-  font-size: 13px;
+  font-size: 12px;
   flex-shrink: 0;
 }
 
-.btn-copy:hover {
+.btn-copy.copied {
   background: #15803d;
 }
 
@@ -356,6 +426,25 @@ body {
   padding: 16px 0;
 }
 
+.site-footer {
+  border-top: 1px solid #1e293b;
+  background: #0f172a;
+  padding: 18px 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-note {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
 .toast {
   position: fixed;
   bottom: 20px;
@@ -366,7 +455,7 @@ body {
   padding: 10px 18px;
   border-radius: 999px;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 13px;
   z-index: 50;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
