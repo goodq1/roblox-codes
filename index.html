@@ -3,8 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Top 100 Roblox Game Codes Directory | Active & Expired Codes</title>
-  <meta name="description" content="Browse active and expired codes for the top 100 Roblox games with one-click copy support." />
+  <title>Roblox Codes Hub — Active Codes for Top 100 Roblox Games</title>
+  <meta
+    name="description"
+    content="Find working active codes for the top 100 Roblox games with one-click copy, category filters, and redemption guides."
+  />
+  <meta
+    name="keywords"
+    content="Roblox codes, active Roblox codes, free Roblox rewards, Blox Fruits codes, Dress To Impress codes, Shindo Life codes, RIVALS codes"
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://goodq1.github.io/roblox-codes/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Roblox Codes Hub — Top 100 Roblox Games Codes" />
+  <meta
+    property="og:description"
+    content="Browse active codes across 100 popular Roblox experiences and copy codes in one tap."
+  />
+  <meta property="og:url" content="https://goodq1.github.io/roblox-codes/" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Roblox Codes Hub",
+      "url": "https://goodq1.github.io/roblox-codes/",
+      "description": "Directory of active codes for the top 100 Roblox games with instant copy support."
+    }
+  </script>
+
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -12,26 +40,38 @@
     <div class="container header-inner">
       <div class="brand">
         <span class="brand-badge">TOP 100</span>
-        <h1>Roblox Codes Hub</h1>
+        <div>
+          <h1>Roblox Codes Hub</h1>
+          <p class="brand-subtitle">Instant one-tap copy for active game codes</p>
+        </div>
       </div>
       <div class="stats-bar" id="statsBar">
         <span class="stat-pill" id="gamesCountPill">100 Games</span>
         <span class="stat-pill active-pill" id="activeCountPill">0 Active Codes</span>
+        <span class="stat-pill update-pill" id="updatedPill">Updated: Dec 2026</span>
       </div>
     </div>
   </header>
 
   <main class="container main-content">
+    <section class="hero-strip">
+      <div>
+        <h2>Find &amp; Copy Active Roblox Codes Fast</h2>
+        <p>Search by game name, code, or category — built for quick mobile copying.</p>
+      </div>
+      <div class="quick-picks" id="quickPicks"></div>
+    </section>
+
     <section class="controls-panel">
       <div class="search-row">
         <input
           type="text"
           id="searchInput"
           class="search-input"
-          placeholder="Search among 100 Roblox games or codes..."
+          placeholder="Search among 100 Roblox games or codes (e.g., Blox Fruits, RIVALS, Fisch)..."
           autocomplete="off"
         />
-        <button id="clearSearchBtn" class="btn btn-ghost" type="button">Clear</button>
+        <button id="clearSearchBtn" class="btn btn-ghost" type="button">Reset</button>
       </div>
 
       <div class="filters-row" id="categoryFilters">
@@ -40,25 +80,34 @@
         <button class="filter-btn" data-category="Action" type="button">Action</button>
         <button class="filter-btn" data-category="Simulator" type="button">Simulator</button>
         <button class="filter-btn" data-category="Social" type="button">Social</button>
-        <button class="filter-btn" data-filter="has-active" type="button">With Active Codes</button>
+        <button class="filter-btn" data-filter="has-active" type="button">Has Active Codes</button>
       </div>
     </section>
 
     <section id="gamesListView">
       <div class="section-meta">
-        <h2 id="resultsTitle">All 100 Roblox Games</h2>
-        <span id="resultsCount">Showing 100 games</span>
+        <h2 id="resultsTitle">Top 100 Roblox Games</h2>
+        <span id="resultsCount">Showing 100 of 100 games</span>
       </div>
       <div id="gamesGrid" class="games-grid"></div>
     </section>
 
     <section id="gameDetailView" class="game-detail hidden">
       <button id="backToListBtn" class="btn btn-secondary back-btn" type="button">
-        ← Back to All 100 Games
+        ← Back to Top 100 Games
       </button>
       <div id="gameDetailContent"></div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Roblox Codes Hub</strong> — Community code directory for top 100 Roblox games.</p>
+      <p class="footer-note">
+        Game codes are released by their respective developers and may expire without prior notice. Not affiliated with Roblox Corporation.
+      </p>
+    </div>
+  </footer>
 
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
@@ -72,6 +121,7 @@
     const clearSearchBtn = document.getElementById("clearSearchBtn");
     const backToListBtn = document.getElementById("backToListBtn");
     const categoryFilters = document.getElementById("categoryFilters");
+    const quickPicksEl = document.getElementById("quickPicks");
     const resultsTitle = document.getElementById("resultsTitle");
     const resultsCount = document.getElementById("resultsCount");
     const gamesCountPill = document.getElementById("gamesCountPill");
@@ -90,24 +140,49 @@
       }, 1800);
     }
 
-    async function copyCodeText(codeValue) {
+    async function copyText(textToCopy, labelPrefix = "Copied") {
       try {
-        await navigator.clipboard.writeText(codeValue);
-        showToast(`Copied: ${codeValue}`);
+        await navigator.clipboard.writeText(textToCopy);
+        showToast(`${labelPrefix}: ${textToCopy.length > 28 ? textToCopy.slice(0, 28) + "..." : textToCopy}`);
       } catch (err) {
         const temp = document.createElement("textarea");
-        temp.value = codeValue;
+        temp.value = textToCopy;
         document.body.appendChild(temp);
         temp.select();
         document.execCommand("copy");
         document.body.removeChild(temp);
-        showToast(`Copied: ${codeValue}`);
+        showToast(`${labelPrefix}: ${textToCopy.length > 28 ? textToCopy.slice(0, 28) + "..." : textToCopy}`);
       }
+    }
+
+    function renderQuickPicks() {
+      const popularTitles = [
+        "Blox Fruits",
+        "Dress To Impress",
+        "Shindo Life",
+        "RIVALS",
+        "Fisch",
+        "Azure Latch"
+      ];
+
+      const picks = popularTitles
+        .map((name) => robloxGames.find((g) => g.title.toLowerCase() === name.toLowerCase()))
+        .filter(Boolean);
+
+      quickPicksEl.innerHTML = picks
+        .map(
+          (g) =>
+            `<button class="quick-chip" data-open-game="${g.id}" type="button">${g.title}</button>`
+        )
+        .join("");
     }
 
     function updateHeaderStats() {
       const totalGames = robloxGames.length;
-      const totalActive = robloxGames.reduce((sum, g) => sum + (g.activeCodes ? g.activeCodes.length : 0), 0);
+      const totalActive = robloxGames.reduce(
+        (sum, g) => sum + (g.activeCodes ? g.activeCodes.length : 0),
+        0
+      );
       gamesCountPill.textContent = `${totalGames} Games`;
       activeCountPill.textContent = `${totalActive} Active Codes`;
 
@@ -121,7 +196,8 @@
       const q = searchInput.value.trim().toLowerCase();
       return robloxGames.filter((game) => {
         const matchesCategory = selectedCategory === "All" || game.category === selectedCategory;
-        const matchesActiveFilter = !onlyWithActive || (game.activeCodes && game.activeCodes.length > 0);
+        const matchesActiveFilter =
+          !onlyWithActive || (game.activeCodes && game.activeCodes.length > 0);
         const matchesQuery =
           !q ||
           game.title.toLowerCase().includes(q) ||
@@ -139,11 +215,13 @@
 
       const list = getFilteredGames();
       resultsTitle.textContent =
-        selectedCategory === "All" ? `Top ${robloxGames.length} Roblox Games` : `${selectedCategory} Games`;
+        selectedCategory === "All"
+          ? `Top ${robloxGames.length} Roblox Games`
+          : `${selectedCategory} Games`;
       resultsCount.textContent = `Showing ${list.length} of ${robloxGames.length} games`;
 
       if (list.length === 0) {
-        gamesGrid.innerHTML = `<div class="empty-state">No matching games or codes found.</div>`;
+        gamesGrid.innerHTML = `<div class="empty-state">No matching games or codes found. Try another keyword.</div>`;
         return;
       }
 
@@ -158,7 +236,7 @@
                 <span class="category-tag">${game.category}</span>
               </div>
               <h3 class="game-title">${game.title}</h3>
-              <p class="game-sub">${game.popularity || "Roblox Game"}</p>
+              <p class="game-sub">${game.popularity || "Roblox Experience"}</p>
               <div class="card-counts">
                 <span class="count-active">${activeCount} Active</span>
                 <span class="count-expired">${expiredCount} Expired</span>
@@ -181,6 +259,7 @@
 
       const activeList = game.activeCodes || [];
       const expiredList = game.expiredCodes || [];
+      const allActiveText = activeList.map((c) => c.code).join("\n");
 
       const activeHtml =
         activeList.length > 0
@@ -190,7 +269,7 @@
                 <div class="code-row active-row">
                   <div class="code-info">
                     <span class="code-text">${item.code}</span>
-                    <span class="code-reward">${item.reward || "Reward"}</span>
+                    <span class="code-reward">${item.reward || "Working Code"}</span>
                   </div>
                   <button class="btn btn-copy" data-copy="${item.code}" type="button">Copy</button>
                 </div>
@@ -214,7 +293,7 @@
               `
               )
               .join("")
-          : `<p class="empty-codes">No expired codes recorded.</p>`;
+          : `<p class="empty-codes">No expired codes listed for this game.</p>`;
 
       gameDetailContent.innerHTML = `
         <div class="detail-card">
@@ -222,7 +301,14 @@
             <span class="rank-badge">#${game.rank}</span>
             <span class="category-tag">${game.category}</span>
           </div>
-          <h2>${game.title} Codes</h2>
+          <div class="detail-title-row">
+            <h2>${game.title} Codes</h2>
+            ${
+              activeList.length > 0
+                ? `<button id="copyAllActiveBtn" class="btn btn-copy-all" type="button">Copy All Active (${activeList.length})</button>`
+                : ""
+            }
+          </div>
           <p class="how-to-redeem"><strong>How to Redeem:</strong> ${game.howToRedeem}</p>
 
           <div class="codes-section">
@@ -236,6 +322,17 @@
           </div>
         </div>
       `;
+
+      const copyAllBtn = document.getElementById("copyAllActiveBtn");
+      if (copyAllBtn && allActiveText) {
+        copyAllBtn.addEventListener("click", () => {
+          copyText(allActiveText, "Copied all active codes");
+          copyAllBtn.textContent = "Copied All!";
+          setTimeout(() => {
+            copyAllBtn.textContent = `Copy All Active (${activeList.length})`;
+          }, 1500);
+        });
+      }
     }
 
     categoryFilters.addEventListener("click", (e) => {
@@ -253,6 +350,13 @@
       }
 
       renderGamesList();
+    });
+
+    quickPicksEl.addEventListener("click", (e) => {
+      const chip = e.target.closest("[data-open-game]");
+      if (!chip) return;
+      renderGameDetail(chip.dataset.openGame);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
     searchInput.addEventListener("input", renderGamesList);
@@ -277,7 +381,14 @@
     gameDetailContent.addEventListener("click", (e) => {
       const copyBtn = e.target.closest("[data-copy]");
       if (!copyBtn) return;
-      copyCodeText(copyBtn.dataset.copy);
+      const codeVal = copyBtn.dataset.copy;
+      copyText(codeVal, "Copied");
+      copyBtn.textContent = "Copied!";
+      copyBtn.classList.add("copied");
+      setTimeout(() => {
+        copyBtn.textContent = "Copy";
+        copyBtn.classList.remove("copied");
+      }, 1300);
     });
 
     backToListBtn.addEventListener("click", () => {
@@ -285,6 +396,7 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
+    renderQuickPicks();
     updateHeaderStats();
     renderGamesList();
   </script>
